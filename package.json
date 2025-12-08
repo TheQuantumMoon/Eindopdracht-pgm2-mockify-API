@@ -1,0 +1,23 @@
+{
+  "name": "eindopdracht-thequantummoon",
+  "version": "1.0.0",
+  "description": "",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/pgm-2526-programming-2/eindopdracht-TheQuantumMoon.git"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "bugs": {
+    "url": "https://github.com/pgm-2526-programming-2/eindopdracht-TheQuantumMoon/issues"
+  },
+  "homepage": "https://github.com/pgm-2526-programming-2/eindopdracht-TheQuantumMoon#readme",
+  "dependencies": {
+    "express": "^5.2.1"
+  }
+}
