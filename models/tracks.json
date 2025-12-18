@@ -1,0 +1,461 @@
+[
+  {
+    "Naam": "Binary Breakdown",
+    "Beats per minute": 128,
+    "Duur in seconden": 210,
+    "Jaar uitgebracht": 2022,
+    "Artiesten": ["The Compilers", "Bitwise Benny"],
+    "Genres": ["Synthwave", "Techno"],
+    "Spotify URL": "https://spotify.com/track/binary-breakdown"
+  },
+  {
+    "Naam": "Hello World Anthem",
+    "Beats per minute": 95,
+    "Duur in seconden": 185,
+    "Jaar uitgebracht": 2018,
+    "Artiesten": ["Initial Commit"],
+    "Genres": ["Pop-Rock"],
+    "Spotify URL": "https://spotify.com/track/hello-world-anthem"
+  },
+  {
+    "Naam": "The Recursion Loop",
+    "Beats per minute": 140,
+    "Duur in seconden": 300,
+    "Jaar uitgebracht": 2023,
+    "Artiesten": ["Stack Overflow"],
+    "Genres": ["Progressive Trance"],
+    "Spotify URL": "https://spotify.com/track/the-recursion-loop"
+  },
+  {
+    "Naam": "404 Love Not Found",
+    "Beats per minute": 80,
+    "Duur in seconden": 245,
+    "Jaar uitgebracht": 2019,
+    "Artiesten": ["Error Code Ella"],
+    "Genres": ["Indie Acoustic"],
+    "Spotify URL": "https://spotify.com/track/404-love-not-found"
+  },
+  {
+    "Naam": "Agile Sprint Beat",
+    "Beats per minute": 120,
+    "Duur in seconden": 150,
+    "Jaar uitgebracht": 2024,
+    "Artiesten": ["Scrum Masters"],
+    "Genres": ["House"],
+    "Spotify URL": "https://spotify.com/track/agile-sprint-beat"
+  },
+  {
+    "Naam": "Debugging in the Moonlight",
+    "Beats per minute": 65,
+    "Duur in seconden": 280,
+    "Jaar uitgebracht": 2020,
+    "Artiesten": ["Late Night Coder"],
+    "Genres": ["Lo-Fi Hip Hop"],
+    "Spotify URL": "https://spotify.com/track/debugging-in-the-moonlight"
+  },
+  {
+    "Naam": "The Algorithmic Flow",
+    "Beats per minute": 110,
+    "Duur in seconden": 220,
+    "Jaar uitgebracht": 2021,
+    "Artiesten": ["Data Structure Duo"],
+    "Genres": ["Ambient"],
+    "Spotify URL": "https://spotify.com/track/the-algorithmic-flow"
+  },
+  {
+    "Naam": "Compile Time Blues",
+    "Beats per minute": 75,
+    "Duur in seconden": 315,
+    "Jaar uitgebracht": 2017,
+    "Artiesten": ["Syntax Error Seven"],
+    "Genres": ["Jazz Fusion"],
+    "Spotify URL": "https://spotify.com/track/compile-time-blues"
+  },
+  {
+    "Naam": "Microservice Groove",
+    "Beats per minute": 132,
+    "Duur in seconden": 190,
+    "Jaar uitgebracht": 2023,
+    "Artiesten": ["API Gateway"],
+    "Genres": ["Electro Funk"],
+    "Spotify URL": "https://spotify.com/track/microservice-groove"
+  },
+  {
+    "Naam": "The Git Merge Conflict",
+    "Beats per minute": 90,
+    "Duur in seconden": 260,
+    "Jaar uitgebracht": 2024,
+    "Artiesten": ["Branch Manager"],
+    "Genres": ["Grunge"],
+    "Spotify URL": "https://spotify.com/track/the-git-merge-conflict"
+  },
+  {
+    "Naam": "Object Oriented Overture",
+    "Beats per minute": 105,
+    "Duur in seconden": 255,
+    "Jaar uitgebracht": 2020,
+    "Artiesten": ["Inheritance Trio"],
+    "Genres": ["Classical Crossover"],
+    "Spotify URL": "https://spotify.com/track/object-oriented-overture"
+  },
+  {
+    "Naam": "Cloud Computing Rhapsody",
+    "Beats per minute": 125,
+    "Duur in seconden": 275,
+    "Jaar uitgebracht": 2022,
+    "Artiesten": ["Serverless Symphony"],
+    "Genres": ["Uplifting Trance"],
+    "Spotify URL": "https://spotify.com/track/cloud-computing-rhapsody"
+  },
+  {
+    "Naam": "The Missing Semicolon",
+    "Beats per minute": 100,
+    "Duur in seconden": 175,
+    "Jaar uitgebracht": 2018,
+    "Artiesten": ["Punctuation Panic"],
+    "Genres": ["Ska Punk"],
+    "Spotify URL": "https://spotify.com/track/the-missing-semicolon"
+  },
+  {
+    "Naam": "Functional Harmony",
+    "Beats per minute": 85,
+    "Duur in seconden": 230,
+    "Jaar uitgebracht": 2023,
+    "Artiesten": ["Pure Functions"],
+    "Genres": ["Ambient Jazz"],
+    "Spotify URL": "https://spotify.com/track/functional-harmony"
+  },
+  {
+    "Naam": "Database Dive",
+    "Beats per minute": 135,
+    "Duur in seconden": 205,
+    "Jaar uitgebracht": 2021,
+    "Artiesten": ["SQL Squad"],
+    "Genres": ["Hardstyle"],
+    "Spotify URL": "https://spotify.com/track/database-dive"
+  },
+  {
+    "Naam": "The Cache Hit",
+    "Beats per minute": 115,
+    "Duur in seconden": 160,
+    "Jaar uitgebracht": 2024,
+    "Artiesten": ["Latency Killers"],
+    "Genres": ["Trap"],
+    "Spotify URL": "https://spotify.com/track/the-cache-hit"
+  },
+  {
+    "Naam": "Legacy Code Lament",
+    "Beats per minute": 70,
+    "Duur in seconden": 330,
+    "Jaar uitgebracht": 2019,
+    "Artiesten": ["Maintenance Mode"],
+    "Genres": ["Sad Core"],
+    "Spotify URL": "https://spotify.com/track/legacy-code-lament"
+  },
+  {
+    "Naam": "Responsive Design Dance",
+    "Beats per minute": 128,
+    "Duur in seconden": 195,
+    "Jaar uitgebracht": 2020,
+    "Artiesten": ["Frontend Fighters"],
+    "Genres": ["Disco"],
+    "Spotify URL": "https://spotify.com/track/responsive-design-dance"
+  },
+  {
+    "Naam": "Encryption Eternity",
+    "Beats per minute": 98,
+    "Duur in seconden": 240,
+    "Jaar uitgebracht": 2022,
+    "Artiesten": ["Cipher Souls"],
+    "Genres": ["Gothic Industrial"],
+    "Spotify URL": "https://spotify.com/track/encryption-eternity"
+  },
+  {
+    "Naam": "The Kernel Panic",
+    "Beats per minute": 150,
+    "Duur in seconden": 180,
+    "Jaar uitgebracht": 2023,
+    "Artiesten": ["System Failure"],
+    "Genres": ["Death Metal"],
+    "Spotify URL": "https://spotify.com/track/the-kernel-panic"
+  },
+  {
+    "Naam": "The Docker Container",
+    "Beats per minute": 120,
+    "Duur in seconden": 215,
+    "Jaar uitgebracht": 2024,
+    "Artiesten": ["The Virtualizers"],
+    "Genres": ["Deep House"],
+    "Spotify URL": "https://spotify.com/track/the-docker-container"
+  },
+  {
+    "Naam": "The API Call",
+    "Beats per minute": 105,
+    "Duur in seconden": 165,
+    "Jaar uitgebracht": 2021,
+    "Artiesten": ["Request & Response"],
+    "Genres": ["Reggae"],
+    "Spotify URL": "https://spotify.com/track/the-api-call"
+  },
+  {
+    "Naam": "Synchronous Sunset",
+    "Beats per minute": 78,
+    "Duur in seconden": 290,
+    "Jaar uitgebracht": 2019,
+    "Artiesten": ["Async Apathy"],
+    "Genres": ["Chillwave"],
+    "Spotify URL": "https://spotify.com/track/synchronous-sunset"
+  },
+  {
+    "Naam": "The Buffer Overflow",
+    "Beats per minute": 145,
+    "Duur in seconden": 140,
+    "Jaar uitgebracht": 2022,
+    "Artiesten": ["The Exploiters"],
+    "Genres": ["Gabber"],
+    "Spotify URL": "https://spotify.com/track/the-buffer-overflow"
+  },
+  {
+    "Naam": "The DevOps Drill",
+    "Beats per minute": 130,
+    "Duur in seconden": 200,
+    "Jaar uitgebracht": 2023,
+    "Artiesten": ["CI/CD Crew"],
+    "Genres": ["Industrial"],
+    "Spotify URL": "https://spotify.com/track/the-devops-drill"
+  },
+  {
+    "Naam": "JSON Jive",
+    "Beats per minute": 118,
+    "Duur in seconden": 170,
+    "Jaar uitgebracht": 2020,
+    "Artiesten": ["Serializer Sam"],
+    "Genres": ["Swing Jazz"],
+    "Spotify URL": "https://spotify.com/track/json-jive"
+  },
+  {
+    "Naam": "The JavaScript Jitter",
+    "Beats per minute": 122,
+    "Duur in seconden": 185,
+    "Jaar uitgebracht": 2024,
+    "Artiesten": ["Node Runners"],
+    "Genres": ["Nu Disco"],
+    "Spotify URL": "https://spotify.com/track/the-javascript-jitter"
+  },
+  {
+    "Naam": "Machine Learning Melancholy",
+    "Beats per minute": 60,
+    "Duur in seconden": 350,
+    "Jaar uitgebracht": 2021,
+    "Artiesten": ["Neural Network Noise"],
+    "Genres": ["Post-Rock"],
+    "Spotify URL": "https://spotify.com/track/machine-learning-melancholy"
+  },
+  {
+    "Naam": "The Python Script",
+    "Beats per minute": 100,
+    "Duur in seconden": 225,
+    "Jaar uitgebracht": 2018,
+    "Artiesten": ["Indent Kings"],
+    "Genres": ["Hip Hop"],
+    "Spotify URL": "https://spotify.com/track/the-python-script"
+  },
+  {
+    "Naam": "Refactoring the Past",
+    "Beats per minute": 88,
+    "Duur in seconden": 285,
+    "Jaar uitgebracht": 2022,
+    "Artiesten": ["Clean Code Collective"],
+    "Genres": ["Soul"],
+    "Spotify URL": "https://spotify.com/track/refactoring-the-past"
+  },
+  {
+    "Naam": "The Distributed System",
+    "Beats per minute": 136,
+    "Duur in seconden": 235,
+    "Jaar uitgebracht": 2023,
+    "Artiesten": ["Fault Tolerance Four"],
+    "Genres": ["Drum and Bass"],
+    "Spotify URL": "https://spotify.com/track/the-distributed-system"
+  },
+  {
+    "Naam": "C++ Consternation",
+    "Beats per minute": 112,
+    "Duur in seconden": 265,
+    "Jaar uitgebracht": 2017,
+    "Artiesten": ["Pointers Anonymous"],
+    "Genres": ["Power Metal"],
+    "Spotify URL": "https://spotify.com/track/c-consternation"
+  },
+  {
+    "Naam": "The Firewall's Embrace",
+    "Beats per minute": 92,
+    "Duur in seconden": 250,
+    "Jaar uitgebracht": 2024,
+    "Artiesten": ["Security Six"],
+    "Genres": ["Shoegaze"],
+    "Spotify URL": "https://spotify.com/track/the-firewalls-embrace"
+  },
+  {
+    "Naam": "The Hash Table Shuffle",
+    "Beats per minute": 124,
+    "Duur in seconden": 155,
+    "Jaar uitgebracht": 2020,
+    "Artiesten": ["Collision Course"],
+    "Genres": ["Afrobeat"],
+    "Spotify URL": "https://spotify.com/track/the-hash-table-shuffle"
+  },
+  {
+    "Naam": "Monolith Meltdown",
+    "Beats per minute": 140,
+    "Duur in seconden": 175,
+    "Jaar uitgebracht": 2022,
+    "Artiesten": ["The Scaling Issue"],
+    "Genres": ["Punk Rock"],
+    "Spotify URL": "https://spotify.com/track/monolith-meltdown"
+  },
+  {
+    "Naam": "The OAuth Omen",
+    "Beats per minute": 82,
+    "Duur in seconden": 305,
+    "Jaar uitgebracht": 2023,
+    "Artiesten": ["Token Takers"],
+    "Genres": ["Dark Ambient"],
+    "Spotify URL": "https://spotify.com/track/the-oauth-omen"
+  },
+  {
+    "Naam": "Unit Test Tango",
+    "Beats per minute": 108,
+    "Duur in seconden": 190,
+    "Jaar uitgebracht": 2021,
+    "Artiesten": ["Assertion Aces"],
+    "Genres": ["Lounge"],
+    "Spotify URL": "https://spotify.com/track/unit-test-tango"
+  },
+  {
+    "Naam": "The Redundant Backup",
+    "Beats per minute": 72,
+    "Duur in seconden": 320,
+    "Jaar uitgebracht": 2019,
+    "Artiesten": ["Disaster Recovery Dept."],
+    "Genres": ["Slowcore"],
+    "Spotify URL": "https://spotify.com/track/the-redundant-backup"
+  },
+  {
+    "Naam": "The UX Experience",
+    "Beats per minute": 126,
+    "Duur in seconden": 205,
+    "Jaar uitgebracht": 2024,
+    "Artiesten": ["Intuitive Interface"],
+    "Genres": ["Future Funk"],
+    "Spotify URL": "https://spotify.com/track/the-ux-experience"
+  },
+  {
+    "Naam": "The Thread Safe Serenade",
+    "Beats per minute": 94,
+    "Duur in seconden": 245,
+    "Jaar uitgebracht": 2020,
+    "Artiesten": ["Concurrency Quintet"],
+    "Genres": ["Neo-Soul"],
+    "Spotify URL": "https://spotify.com/track/the-thread-safe-serenade"
+  },
+  {
+    "Naam": "Big O Boogie",
+    "Beats per minute": 138,
+    "Duur in seconden": 160,
+    "Jaar uitgebracht": 2022,
+    "Artiesten": ["Asymptotic Analysts"],
+    "Genres": ["Breakbeat"],
+    "Spotify URL": "https://spotify.com/track/big-o-boogie"
+  },
+  {
+    "Naam": "The Open Source Odyssey",
+    "Beats per minute": 80,
+    "Duur in seconden": 340,
+    "Jaar uitgebracht": 2023,
+    "Artiesten": ["The Contributers"],
+    "Genres": ["Epic Orchestral"],
+    "Spotify URL": "https://spotify.com/track/the-open-source-odyssey"
+  },
+  {
+    "Naam": "Virtual Machine Vibe",
+    "Beats per minute": 115,
+    "Duur in seconden": 195,
+    "Jaar uitgebracht": 2021,
+    "Artiesten": ["Hypervisor Hype"],
+    "Genres": ["Vaporwave"],
+    "Spotify URL": "https://spotify.com/track/virtual-machine-vibe"
+  },
+  {
+    "Naam": "Patch Tuesday Party",
+    "Beats per minute": 128,
+    "Duur in seconden": 180,
+    "Jaar uitgebracht": 2018,
+    "Artiesten": ["System Admins"],
+    "Genres": ["Electro Pop"],
+    "Spotify URL": "https://spotify.com/track/patch-tuesday-party"
+  },
+  {
+    "Naam": "The Lambda Function Lullaby",
+    "Beats per minute": 68,
+    "Duur in seconden": 270,
+    "Jaar uitgebracht": 2024,
+    "Artiesten": ["Serverless Singers"],
+    "Genres": ["Ambient Folk"],
+    "Spotify URL": "https://spotify.com/track/the-lambda-function-lullaby"
+  },
+  {
+    "Naam": "Continuous Integration Crisis",
+    "Beats per minute": 142,
+    "Duur in seconden": 150,
+    "Jaar uitgebracht": 2020,
+    "Artiesten": ["Build Failure Brigade"],
+    "Genres": ["Hardcore Punk"],
+    "Spotify URL": "https://spotify.com/track/continuous-integration-crisis"
+  },
+  {
+    "Naam": "The Quantum Computing Quest",
+    "Beats per minute": 90,
+    "Duur in seconden": 310,
+    "Jaar uitgebracht": 2023,
+    "Artiesten": ["Qubit Quartet"],
+    "Genres": ["Experimental"],
+    "Spotify URL": "https://spotify.com/track/the-quantum-computing-quest"
+  },
+  {
+    "Naam": "The Compiler's Kiss",
+    "Beats per minute": 100,
+    "Duur in seconden": 220,
+    "Jaar uitgebracht": 2017,
+    "Artiesten": ["Source Code Siren"],
+    "Genres": ["Dream Pop"],
+    "Spotify URL": "https://spotify.com/track/the-compilers-kiss"
+  },
+  {
+    "Naam": "The Blockchain Beat",
+    "Beats per minute": 130,
+    "Duur in seconden": 200,
+    "Jaar uitgebracht": 2022,
+    "Artiesten": ["Ledger Lineup"],
+    "Genres": ["Dubstep"],
+    "Spotify URL": "https://spotify.com/track/the-blockchain-beat"
+  },
+  {
+    "Naam": "The Code Review Riff",
+    "Beats per minute": 118,
+    "Duur in seconden": 165,
+    "Jaar uitgebracht": 2024,
+    "Artiesten": ["Peer Pressure Band"],
+    "Genres": ["Alternative Rock"],
+    "Spotify URL": "https://spotify.com/track/the-code-review-riff"
+  },
+  {
+    "Naam": "The End-of-Life Emo",
+    "Beats per minute": 75,
+    "Duur in seconden": 295,
+    "Jaar uitgebracht": 2019,
+    "Artiesten": ["Deprecated Dreams"],
+    "Genres": ["Emo"],
+    "Spotify URL": "https://spotify.com/track/the-end-of-life-emo"
+  }
+]
