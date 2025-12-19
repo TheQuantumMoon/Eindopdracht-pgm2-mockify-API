@@ -19,40 +19,40 @@ function writeTrackData(track) {
   );
 }
 
-function getPlaylists(req, res) {
-  const playlists = getTrackData();
-  return res.status(200).json(playlists);
+function getTracks(req, res) {
+  const tracks = getTrackData();
+  return res.status(200).json(tracks);
 }
 
-function getPlaylistById(req, res) {
+function getTrackById(req, res) {
   const id = req.params.id;
-  const playlists = getPlaylistData();
-  const playlist = playlists.find((playlist) => playlist.id === id);
-  return res.status(200).json(playlist);
+  const tracks = getTrackData();
+  const track = tracks.find((track) => track.id === id);
+  return res.status(200).json(track);
 }
 
-function updatePlaylist(req, res) {
+function updateTrack(req, res) {
   const id = req.params.id;
-  const playlists = getPlaylistData();
-  const index = playlists.findIndex((playlist) => playlist.id === id);
-  playlists[index] = req.body;
-  writePlaylistData(playlists);
-  return res.status(200).json(playlists[index]);
+  const tracks = getTrackData();
+  const index = tracks.findIndex((track) => track.id === id);
+  tracks[index] = req.body;
+  writeTrackData(tracks);
+  return res.status(200).json(tracks[index]);
 }
 
-function addPlaylist(req, res) {
-  const playlists = getPlaylistData();
-  const newPlaylist = { id: crypto.randomUUID(), ...req.body };
-  const newPlaylists = [...playlists, newPlaylist];
-  writePlaylistData(newPlaylists);
-  return res.status(201).json(newPlaylist);
+function addTrack(req, res) {
+  const tracks = getTrackData();
+  const newTrack = { id: crypto.randomUUID(), ...req.body };
+  const newTracks = [...tracks, newTrack];
+  writeTrackData(newTracks);
+  return res.status(201).json(newTrack);
 }
 
-function removePlaylist(req, res) {
+function removeTrack(req, res) {
   const id = req.params.id;
-  const playlists = getPlaylistData();
-  const updatedPlaylists = playlists.filter((playlist) => playlist.id !== id);
-  writePlaylistData(updatedPlaylists);
+  const tracks = getTrackData();
+  const updatedTracks = tracks.filter((track) => track.id !== id);
+  writeTrackData(updatedTracks);
   return res.status(200).json({});
 }
 
