@@ -7,14 +7,14 @@ const path = require("path");
 
 function getTrackData() {
   const trackFile = fs.readFileSync(
-    path.join(__dirname, "..", "models", "track.json")
+    path.join(__dirname, "..", "models", "tracks.json")
   );
   return JSON.parse(trackFile);
 }
 
 function writeTrackData(track) {
   fs.writeFileSync(
-    path.join(__dirname, "..", "models", "track.json"),
+    path.join(__dirname, "..", "models", "tracks.json"),
     JSON.stringify(track)
   );
 }

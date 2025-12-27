@@ -7,8 +7,8 @@ const port = 3000;
 
 app.use(express.json());
 
-app.get("/playlists", playlistsRoutes);
-app.get("/tracks", tracksRoutes);
+app.use("/playlists", playlistsRoutes);
+app.use("/tracks", tracksRoutes);
 
 app.listen(port, () => {
   console.log(`Example app listening on port ${port}`);
