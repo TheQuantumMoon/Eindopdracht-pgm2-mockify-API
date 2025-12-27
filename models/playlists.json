@@ -1,352 +1,162 @@
 [
   {
-    "Naam": "Deep Focus: Debugging Flow",
-    "Beschrijving": "Lo-fi beats en ambient klanken voor diepe concentratie tijdens het opsporen van bugs of het schrijven van complexe algoritmen.",
-    "Author": "The Code Whisperer",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/0"
+    "id": "1a2b3c4d-5e6f-7a8b-9c0d-e1f2a3b4c5d6",
+    "naam": "Morning Coffee Jazz",
+    "beschrijving": "De perfecte mix van rustige piano en saxofoon voor een ontspannen start van je dag.",
+    "author": "Jazz Vibes Collective",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DX2sUQpS0tGmS"
   },
   {
-    "Naam": "Agile Sprint Power Hour",
-    "Beschrijving": "Snelle, energieke tracks met een hoog BPM om door je dagelijkse Scrum-taken heen te knallen.",
-    "Author": "Scrum Master Mind",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/1"
+    "id": "a1b2c3d4-e5f6-4a5b-bcde-f1234567890a",
+    "naam": "Deep Focus Work",
+    "beschrijving": "Concentratie-verhogende ambient en lo-fi tracks zonder vocalen.",
+    "author": "Productivity Guru",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DWZeKHA6V9ZMC"
   },
   {
-    "Naam": "Syntax Error Symphony",
-    "Beschrijving": "Melancholische instrumentale muziek om het verlies van een gemiste puntkomma te verwerken. Perfect voor late nachten.",
-    "Author": "Late Night Coder",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/2"
+    "id": "f8e7d6c5-b4a3-4210-9876-543210abcdef",
+    "naam": "Mijn Geheime Guilty Pleasures",
+    "beschrijving": "Liedjes die ik alleen zing als er niemand thuis is.",
+    "author": "Anonieme Gebruiker",
+    "visibility": "private",
+    "spotify_url": "https://open.spotify.com/playlist/private_link_001"
   },
   {
-    "Naam": "Frontend Friday Funk",
-    "Beschrijving": "Vrolijke funk en disco om de week af te sluiten met het stylen van je CSS en het pushen van je front-end code.",
-    "Author": "CSS King",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/3"
+    "id": "312e4567-e89b-12d3-a456-426614174000",
+    "naam": "80s Synthwave Drive",
+    "beschrijving": "Neon lichten, snelle auto's en de beste retro synthesizer klanken.",
+    "author": "RetroWave Kid",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DXdLEN7SFSnea"
   },
   {
-    "Naam": "The Java Jive: Enterprise Hits",
-    "Beschrijving": "Klassieke jazz en big band voor serieuze Enterprise-ontwikkeling. Swingende code gegarandeerd.",
-    "Author": "OOP Maestro",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/4"
+    "id": "927461bc-3d1f-4f2a-a9e1-123456789abc",
+    "naam": "Nederlandse Top 40",
+    "beschrijving": "De meest populaire tracks van dit moment in Nederland.",
+    "author": "Chart Masters",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DX48TT0SSTuBs"
   },
   {
-    "Naam": "Hacker's Haven: Cyberpunk Sounds",
-    "Beschrijving": "Donkere, dreunende elektronische muziek, ideaal voor cybersecurity taken, pentesting en het kraken van virtuele kluizen.",
-    "Author": "Binary Bandit",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/5"
+    "id": "550e8400-e29b-41d4-a716-446655440000",
+    "naam": "Gym Hardstyle Power",
+    "beschrijving": "Maximale energie voor je zwaarste lifts.",
+    "author": "Iron Addict",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DX0Aaer7Yv99R"
   },
   {
-    "Naam": "Python Productivity Pulse",
-    "Beschrijving": "Minimalistische techno en house om de flow van efficiënte Python-scripts na te bootsen. Indentatie-vriendelijk.",
-    "Author": "Anaconda Alchemist",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/6"
+    "id": "62b3c4d5-e6f7-48a9-b0c1-d2e3f4a5b6c7",
+    "naam": "Rainy Night Blues",
+    "beschrijving": "Melancholische blues voor wanneer het buiten regent tegen het raam.",
+    "author": "The Soul Collector",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DXbk9866vN9_B"
   },
   {
-    "Naam": "Refactoring & Cleanup Ritual",
-    "Beschrijving": "Rustige, opbeurende muziek om te luisteren tijdens het verbeteren en opschonen van oude, rommelige code.",
-    "Author": "Clean Code Collective",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/7"
+    "id": "11223344-5566-7788-9900-aabbccddeeff",
+    "naam": "Zomerse Barbecue 2024",
+    "beschrijving": "Vrolijke hits voor in de tuin met vrienden en familie.",
+    "author": "Pieter Post",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DX4pJ9pUAnS9m"
   },
   {
-    "Naam": "Git Conflict Grind",
-    "Beschrijving": "Lawaaierige metal en hardcore om de frustratie van een lastige merge-conflicten te verlichten.",
-    "Author": "Branch Manager",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/8"
+    "id": "d4735e3a-2111-47d5-86f5-4746c1f1f3a2",
+    "naam": "Study Sessions: Classical",
+    "beschrijving": "Bach, Beethoven en Mozart om je hersenen te kraken.",
+    "author": "University Library",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DX8ntelIDo9uM"
   },
   {
-    "Naam": "Database Design Deep Dive",
-    "Beschrijving": "Epische, instrumentale filmmuziek om je te helpen bij het modelleren van complexe SQL-schema's en relaties.",
-    "Author": "SQL Slinger",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/9"
+    "id": "bc822920-561b-426c-9467-36e76550257e",
+    "naam": "Roadtrip Classics",
+    "beschrijving": "Zing mee met de grootste klassiekers aller tijden.",
+    "author": "Traveler Jane",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DX56YvSldWu70"
   },
   {
-    "Naam": "Cloud Computing Calm",
-    "Beschrijving": "Ambient sferen en etherische klanken voor het beheren van servers en de infrastructuur in de cloud.",
-    "Author": "Serverless Seraph",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/10"
+    "id": "e2e94770-4966-4f40-8f64-47f2023b3711",
+    "naam": "Meditation & Zen",
+    "beschrijving": "Vind je innerlijke rust met tibetaanse klankschalen en natuurlijke geluiden.",
+    "author": "Yogi Spirit",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DX9uKNfkiS99S"
   },
   {
-    "Naam": "The AI & ML Training Loop",
-    "Beschrijving": "Herhalende, meditatieve elektronische muziek die perfect past bij het trainen van neurale netwerken.",
-    "Author": "Data Scientist Dave",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/11"
+    "id": "f5f1f2f3-f4f5-f6f7-f8f9-f0f1f2f3f4f5",
+    "naam": "Indie Discoveries",
+    "beschrijving": "Nieuwe alternatieve pareltjes die je nog niet kent.",
+    "author": "The Scout",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DXdbX4ghIuNYv"
   },
   {
-    "Naam": "The C++ Compiler Rites",
-    "Beschrijving": "Klassieke en complexe kamermuziek, geschikt voor high-performance en low-level programmeerwerk.",
-    "Author": "Pointers Prodigy",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/12"
+    "id": "a9b8c7d6-e5f4-3210-fedc-ba9876543210",
+    "naam": "Best of Techno 2025",
+    "beschrijving": "De hardste underground beats van het moment.",
+    "author": "Berlin Nightlife",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DX6J5vU4hEbvR"
   },
   {
-    "Naam": "DevOps Deployment Drive",
-    "Beschrijving": "Upbeat rock en EDM om de adrenaline hoog te houden tijdens een kritieke software-implementatie (deployment).",
-    "Author": "CI/CD Crusader",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/13"
+    "id": "c1a2b3c4-d5e6-7f8a-9b0c-1d2e3f4a5b6c",
+    "naam": "Acoustic Covers",
+    "beschrijving": "Bekende popsongs in een prachtig akoestisch jasje.",
+    "author": "Coffee House Sounds",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DX4uPi2iBTug5"
   },
   {
-    "Naam": "Hello World's Greatest Hits",
-    "Beschrijving": "Nostalgische 8-bit muziek en chiptune voor beginners die hun eerste code schrijven.",
-    "Author": "The Newbie",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/14"
+    "id": "d9876543-210a-bcde-fghj-k9876543210a",
+    "naam": "Hiphop Throwbacks",
+    "beschrijving": "De beste hiphop uit de jaren 90 en vroege jaren 2000.",
+    "author": "Old School Fanatic",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DX2A29B78mZ9u"
   },
   {
-    "Naam": "Microservices Migration Mix",
-    "Beschrijving": "Een mix van diverse stijlen, net zoals de verschillende talen en technologieën in een microservice-architectuur.",
-    "Author": "Container King",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/15"
+    "id": "e7b1a9c3-d5f4-4e2b-8a1d-6c8e9f0a1b2c",
+    "naam": "Party Hard 2024",
+    "beschrijving": "Gegarandeerd een volle dansvloer.",
+    "author": "DJ Master Mix",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DXa2PvUpyz6tM"
   },
   {
-    "Naam": "The Functional Programming Fast Track",
-    "Beschrijving": "Snelle, heldere en logische tracks, ideaal voor Haskell of andere functionele talen.",
-    "Author": "Pure Functions Fan",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/16"
+    "id": "b1c2d3e4-f5a6-7890-bcde-f1234567890b",
+    "naam": "Wedding First Dance",
+    "beschrijving": "Romantische nummers voor het perfecte moment.",
+    "author": "Love Stories",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DX76t6Sbs60Jm"
   },
   {
-    "Naam": "The UX/UI Chill Zone",
-    "Beschrijving": "Smooth jazz en R&B om te luisteren terwijl je je concentreert op gebruikerservaring en design.",
-    "Author": "Design Driven Dev",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/17"
+    "id": "f2e3d4c5-b6a7-4890-9876-543210fedcba",
+    "naam": "Draft List: Work in Progress",
+    "beschrijving": "Nog niet klaar, enkel voor eigen gebruik.",
+    "author": "Mark de Vries",
+    "visibility": "private",
+    "spotify_url": "https://open.spotify.com/playlist/private_link_002"
   },
   {
-    "Naam": "Web3 & Blockchain Bounce",
-    "Beschrijving": "Futuristische hip-hop en trap om te bouwen aan de gedecentraliseerde toekomst.",
-    "Author": "Crypto Coder",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/18"
+    "id": "3a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+    "naam": "Metal Core Energy",
+    "beschrijving": "Schreeuw het eruit met de beste metalcore van nu.",
+    "author": "Riff Lord",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DX1tyCD9Q7u3Y"
   },
   {
-    "Naam": "The Legacy Code Lullaby",
-    "Beschrijving": "Zeer rustige, soms wat verouderde, geluiden om het slapende beest van oude systemen niet wakker te maken.",
-    "Author": "Maintenance Mode",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/19"
-  },
-  {
-    "Naam": "System Design Sessions",
-    "Beschrijving": "Ambient/Drone muziek om het hoofd koel te houden tijdens complexe architectuurdiscussies.",
-    "Author": "The Architect",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/20"
-  },
-  {
-    "Naam": "JavaScript Jam: Full Stack",
-    "Beschrijving": "Een dynamische mix van genres, van rustige lo-fi tot snelle electro, net als de veelzijdigheid van JavaScript.",
-    "Author": "Node Ninja",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/21"
-  },
-  {
-    "Naam": "Big Data Beats",
-    "Beschrijving": "Grootschalige, cinemascopische muziek die de omvang van miljarden datapunten weerspiegelt.",
-    "Author": "Hadoop Hype",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/22"
-  },
-  {
-    "Naam": "The Go Routine Groove",
-    "Beschrijving": "Strakke, efficiënte beats die de concurrentie van Go-routines weerspiegelen.",
-    "Author": "Gopher Guy",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/23"
-  },
-  {
-    "Naam": "Responsive Rhythms",
-    "Beschrijving": "Muziek die op elk volume goed klinkt, net als een design dat op elk scherm past.",
-    "Author": "Media Query Master",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/24"
-  },
-  {
-    "Naam": "Unit Test Uplift",
-    "Beschrijving": "Vrolijke, korte tracks om je te motiveren bij het schrijven en uitvoeren van alle unit tests.",
-    "Author": "TDD Triumphs",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/25"
-  },
-  {
-    "Naam": "The Algorithm Trance",
-    "Beschrijving": "Hypnotische, herhalende Trance-muziek die je meeneemt door complexe sorteer- en zoekalgoritmen.",
-    "Author": "Big O Beats",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/26"
-  },
-  {
-    "Naam": "Rust's Safe Space Serenade",
-    "Beschrijving": "Zachte, beveiligde klanken voor programmeurs die genieten van de geheugenveiligheid van Rust.",
-    "Author": "Borrow Checker",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/27"
-  },
-  {
-    "Naam": "The Terminal Tune-Up",
-    "Beschrijving": "Rock en Metal om de energie hoog te houden tijdens lange sessies in de command-line.",
-    "Author": "Bash Boss",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/28"
-  },
-  {
-    "Naam": "Documentation Drill",
-    "Beschrijving": "Aangename, onopvallende muziek om het schrijven van technische documentatie draaglijker te maken.",
-    "Author": "Markdown Maven",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/29"
-  },
-  {
-    "Naam": "Virtual Reality Vibes",
-    "Beschrijving": "Synthetische en ruimtelijke muziek voor het ontwikkelen van VR- en AR-applicaties.",
-    "Author": "Metaverse Musician",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/30"
-  },
-  {
-    "Naam": "NoSQL Non-Conformity",
-    "Beschrijving": "Eclectische, ongestructureerde muziek die de flexibiliteit van NoSQL-databases viert.",
-    "Author": "Mongo Monarch",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/31"
-  },
-  {
-    "Naam": "Pair Programming Power Duos",
-    "Beschrijving": "Tracks met sterke samenwerkingen tussen twee artiesten, ideaal voor paarsgewijs programmeren.",
-    "Author": "Driver & Navigator",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/32"
-  },
-  {
-    "Naam": "The Code Freeze Chill",
-    "Beschrijving": "IJzige, minimale muziek voor de periode dat er geen nieuwe code meer in productie mag.",
-    "Author": "Release Manager",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/33"
-  },
-  {
-    "Naam": "Assembly Language Ambience",
-    "Beschrijving": "Extreem minimale, mechanische geluiden die de laagste niveaus van hardware nabootsen.",
-    "Author": "Low-Level Lord",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/34"
-  },
-  {
-    "Naam": "The Kubernetes K-Pop Mix",
-    "Beschrijving": "Opzwepende, georganiseerde en schaalbare K-Pop hits voor container-orkestratie.",
-    "Author": "Cluster Commander",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/35"
-  },
-  {
-    "Naam": "Cross-Platform Calm",
-    "Beschrijving": "Universele, rustgevende muziek die overal goed klinkt, net als code die overal werkt.",
-    "Author": "Flutter Fanatic",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/36"
-  },
-  {
-    "Naam": "The API Gateway Grunge",
-    "Beschrijving": "Rauwe, ongefilterde rock voor degenen die met veel externe API's werken.",
-    "Author": "The Integrator",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/37"
-  },
-  {
-    "Naam": "E-commerce Eargasm",
-    "Beschrijving": "Optimistische, commerciële popmuziek om te bouwen aan je volgende grote online winkel.",
-    "Author": "Conversion Creator",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/38"
-  },
-  {
-    "Naam": "Functional Test Fusion",
-    "Beschrijving": "Een mix van genres die de succesvolle integratie van verschillende modules weerspiegelt.",
-    "Author": "Quality Assurance",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/39"
-  },
-  {
-    "Naam": "The Ruby Rhythm",
-    "Beschrijving": "Vlotte, elegante en flexibele jazz en hip-hop, ter ere van de 'developer happiness' van Ruby.",
-    "Author": "Rails Rockstar",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/40"
-  },
-  {
-    "Naam": "The Semicolon Solitude",
-    "Beschrijving": "Akoestische gitaarmuziek voor introspectie en het oplossen van die ene vervelende fout.",
-    "Author": "The Quiet Dev",
-    "Visibility": "Private",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/41"
-  },
-  {
-    "Naam": "GOTO Statement Gospel",
-    "Beschrijving": "Heftige, chaotische muziek die de oncontroleerbare stroom van GOTO-statements symboliseert.",
-    "Author": "Spaghetti Code King",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/42"
-  },
-  {
-    "Naam": "Mobile App Motion",
-    "Beschrijving": "Snelle, ritmische en vloeiende beats voor de ontwikkeling van iOS- en Android-apps.",
-    "Author": "Swift Specialist",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/43"
-  },
-  {
-    "Naam": "The Big Refactor Ballad",
-    "Beschrijving": "Lange, meeslepende nummers om de urenlange taak van het volledig herschrijven van een systeem te ondersteunen.",
-    "Author": "System Surgeon",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/44"
-  },
-  {
-    "Naam": "The README Routine",
-    "Beschrijving": "Lichte, luchtige muziek die je helpt bij het documenteren van je projecten.",
-    "Author": "Docu-Mentor",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/45"
-  },
-  {
-    "Naam": "Testing in Production Thriller",
-    "Beschrijving": "Spannende, nerveuze filmmuziek om de horror van het testen in de live-omgeving te weerspiegelen.",
-    "Author": "Chaos Monkey",
-    "Visibility": "Private",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/46"
-  },
-  {
-    "Naam": "The Open Source Overture",
-    "Beschrijving": "Vrolijke, gemeenschappelijke muziek die het plezier van samenwerken en open source codeert.",
-    "Author": "Community Contributor",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/47"
-  },
-  {
-    "Naam": "The PHP Phunk",
-    "Beschrijving": "Klassieke 90's en 00's hip-hop en funk, een knipoog naar de oudere, maar nog steeds relevante, webtaal.",
-    "Author": "Zend Zealot",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/48"
-  },
-  {
-    "Naam": "Data Privacy Protection Pop",
-    "Beschrijving": "Populaire, maar veilige tracks die in overeenstemming zijn met de AVG (GDPR) voor privacy-bewuste codering.",
-    "Author": "GDPR Guardian",
-    "Visibility": "Public",
-    "SpotifyUrl": "http://googleusercontent.com/spotify.com/playlist/49"
+    "id": "9a8b7c6d-5e4f-3210-fedc-ba0987654321",
+    "naam": "Slow Sunday Vibes",
+    "beschrijving": "Neem de tijd en ontspan met deze zachte tracks.",
+    "author": "Sunday Chill",
+    "visibility": "public",
+    "spotify_url": "https://open.spotify.com/playlist/37i9dQZF1DX4sWSpwq3uC3"
   }
 ]
