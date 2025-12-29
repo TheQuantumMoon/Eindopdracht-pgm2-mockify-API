@@ -1,202 +1,202 @@
 [
   {
     "id": "7b2e4f1a-9c3d-4e5b-8f2a-1d6c8e9f0a1b",
-    "naam": "Midnight Echoes",
-    "beats_per_minute": 124,
-    "duur_in_seconden": 215,
-    "jaar_uitgebracht": 2023,
-    "artiesten": ["Luna Ray", "The Orbiters"],
+    "name": "Midnight Echoes",
+    "bpm": 124,
+    "durationSeconds": 215,
+    "yearOfRelease": 2023,
+    "artists": ["Luna Ray", "The Orbiters"],
     "genres": ["Synthwave", "Electronic"],
-    "spotify_url": "https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2"
+    "spotifyUrl": "https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2"
   },
   {
     "id": "a1d2c3b4-e5f6-4a5b-bcde-f1234567890a",
-    "naam": "Dusty Road Blues",
-    "beats_per_minute": 82,
-    "duur_in_seconden": 198,
-    "jaar_uitgebracht": 1998,
-    "artiesten": ["Silas 'Old' Miller"],
+    "name": "Dusty Road Blues",
+    "bpm": 82,
+    "durationSeconds": 198,
+    "yearOfRelease": 1998,
+    "artists": ["Silas 'Old' Miller"],
     "genres": ["Blues", "Acoustic"],
-    "spotify_url": "https://open.spotify.com/track/5vT3xPio9zSHm6vY6Y1T3"
+    "spotifyUrl": "https://open.spotify.com/track/5vT3xPio9zSHm6vY6Y1T3"
   },
   {
     "id": "f8e7d6c5-b4a3-4210-9876-543210abcdef",
-    "naam": "Neon Velocity",
-    "beats_per_minute": 174,
-    "duur_in_seconden": 242,
-    "jaar_uitgebracht": 2021,
-    "artiesten": ["Hyperdrive"],
+    "name": "Neon Velocity",
+    "bpm": 174,
+    "durationSeconds": 242,
+    "yearOfRelease": 2021,
+    "artists": ["Hyperdrive"],
     "genres": ["Drum and Bass"],
-    "spotify_url": "https://open.spotify.com/track/2fG8hRjo0zSHm6vY6Y2R4"
+    "spotifyUrl": "https://open.spotify.com/track/2fG8hRjo0zSHm6vY6Y2R4"
   },
   {
     "id": "312e4567-e89b-12d3-a456-426614174000",
-    "naam": "Zandloper",
-    "beats_per_minute": 95,
-    "duur_in_seconden": 185,
-    "jaar_uitgebracht": 2015,
-    "artiesten": ["De Schaduw"],
+    "name": "Zandloper",
+    "bpm": 95,
+    "durationSeconds": 185,
+    "yearOfRelease": 2015,
+    "artists": ["De Schaduw"],
     "genres": ["Nederhop", "Lofi"],
-    "spotify_url": "https://open.spotify.com/track/1aB2c3D4e5F6g7H8i9J0k"
+    "spotifyUrl": "https://open.spotify.com/track/1aB2c3D4e5F6g7H8i9J0k"
   },
   {
     "id": "927461bc-3d1f-4f2a-a9e1-123456789abc",
-    "naam": "Solar Flare",
-    "beats_per_minute": 128,
-    "duur_in_seconden": 310,
-    "jaar_uitgebracht": 2019,
-    "artiesten": ["DJ Nova", "Nebula"],
+    "name": "Solar Flare",
+    "bpm": 128,
+    "durationSeconds": 310,
+    "yearOfRelease": 2019,
+    "artists": ["DJ Nova", "Nebula"],
     "genres": ["Trance", "Techno"],
-    "spotify_url": "https://open.spotify.com/track/3mN4oPqrStuvWxYzAbCdEf"
+    "spotifyUrl": "https://open.spotify.com/track/3mN4oPqrStuvWxYzAbCdEf"
   },
   {
     "id": "550e8400-e29b-41d4-a716-446655440000",
-    "naam": "Broken Coffee Machine",
-    "beats_per_minute": 110,
-    "duur_in_seconden": 145,
-    "jaar_uitgebracht": 2022,
-    "artiesten": ["The Indie Kids"],
+    "name": "Broken Coffee Machine",
+    "bpm": 110,
+    "durationSeconds": 145,
+    "yearOfRelease": 2022,
+    "artists": ["The Indie Kids"],
     "genres": ["Indie Rock", "Lo-fi"],
-    "spotify_url": "https://open.spotify.com/track/6gH7iJ8kL9mN0oP1qR2sT"
+    "spotifyUrl": "https://open.spotify.com/track/6gH7iJ8kL9mN0oP1qR2sT"
   },
   {
     "id": "62b3c4d5-e6f7-48a9-b0c1-d2e3f4a5b6c7",
-    "naam": "Arctic Winds",
-    "beats_per_minute": 60,
-    "duur_in_seconden": 420,
-    "jaar_uitgebracht": 2010,
-    "artiesten": ["Polaris Ensemble"],
+    "name": "Arctic Winds",
+    "bpm": 60,
+    "durationSeconds": 420,
+    "yearOfRelease": 2010,
+    "artists": ["Polaris Ensemble"],
     "genres": ["Ambient", "Classical"],
-    "spotify_url": "https://open.spotify.com/track/8vW9xY0zA1b2c3d4e5f6g"
+    "spotifyUrl": "https://open.spotify.com/track/8vW9xY0zA1b2c3d4e5f6g"
   },
   {
     "id": "11223344-5566-7788-9900-aabbccddeeff",
-    "naam": "Concrete Jungle",
-    "beats_per_minute": 90,
-    "duur_in_seconden": 230,
-    "jaar_uitgebracht": 1994,
-    "artiesten": ["Urban Prophet"],
+    "name": "Concrete Jungle",
+    "bpm": 90,
+    "durationSeconds": 230,
+    "yearOfRelease": 1994,
+    "artists": ["Urban Prophet"],
     "genres": ["Hip-Hop", "East Coast"],
-    "spotify_url": "https://open.spotify.com/track/1kL2mM3nN4oO5pP6qQ7rR"
+    "spotifyUrl": "https://open.spotify.com/track/1kL2mM3nN4oO5pP6qQ7rR"
   },
   {
     "id": "d4735e3a-2111-47d5-86f5-4746c1f1f3a2",
-    "naam": "Salsa del Sol",
-    "beats_per_minute": 105,
-    "duur_in_seconden": 275,
-    "jaar_uitgebracht": 2005,
-    "artiesten": ["Carlos & The Kings"],
+    "name": "Salsa del Sol",
+    "bpm": 105,
+    "durationSeconds": 275,
+    "yearOfRelease": 2005,
+    "artists": ["Carlos & The Kings"],
     "genres": ["Latin", "Salsa"],
-    "spotify_url": "https://open.spotify.com/track/9sT0uU1vV2wW3xX4yY5zZ"
+    "spotifyUrl": "https://open.spotify.com/track/9sT0uU1vV2wW3xX4yY5zZ"
   },
   {
     "id": "bc822920-561b-426c-9467-36e76550257e",
-    "naam": "Thundershock",
-    "beats_per_minute": 160,
-    "duur_in_seconden": 190,
-    "jaar_uitgebracht": 1985,
-    "artiesten": ["Steel Lightning"],
+    "name": "Thundershock",
+    "bpm": 160,
+    "durationSeconds": 190,
+    "yearOfRelease": 1985,
+    "artists": ["Steel Lightning"],
     "genres": ["Heavy Metal", "Hard Rock"],
-    "spotify_url": "https://open.spotify.com/track/2aB3cD4eF5gH6iJ7kL8mN"
+    "spotifyUrl": "https://open.spotify.com/track/2aB3cD4eF5gH6iJ7kL8mN"
   },
   {
     "id": "e2e94770-4966-4f40-8f64-47f2023b3711",
-    "naam": "Summer Breeze",
-    "beats_per_minute": 118,
-    "duur_in_seconden": 210,
-    "jaar_uitgebracht": 2024,
-    "artiesten": ["Sunshade"],
+    "name": "Summer Breeze",
+    "bpm": 118,
+    "durationSeconds": 210,
+    "yearOfRelease": 2024,
+    "artists": ["Sunshade"],
     "genres": ["Pop", "Deep House"],
-    "spotify_url": "https://open.spotify.com/track/5oP6qQ7rR8sS9tT0uU1vV"
+    "spotifyUrl": "https://open.spotify.com/track/5oP6qQ7rR8sS9tT0uU1vV"
   },
   {
     "id": "f5f1f2f3-f4f5-f6f7-f8f9-f0f1f2f3f4f5",
-    "naam": "Violin Whisper",
-    "beats_per_minute": 75,
-    "duur_in_seconden": 312,
-    "jaar_uitgebracht": 2012,
-    "artiesten": ["Elena Volkov"],
+    "name": "Violin Whisper",
+    "bpm": 75,
+    "durationSeconds": 312,
+    "yearOfRelease": 2012,
+    "artists": ["Elena Volkov"],
     "genres": ["Classical", "Cinematic"],
-    "spotify_url": "https://open.spotify.com/track/3wX4yY5zZ6aA7bB8cC9dD"
+    "spotifyUrl": "https://open.spotify.com/track/3wX4yY5zZ6aA7bB8cC9dD"
   },
   {
     "id": "a9b8c7d6-e5f4-3210-fedc-ba9876543210",
-    "naam": "Gritty Streets",
-    "beats_per_minute": 140,
-    "duur_in_seconden": 205,
-    "jaar_uitgebracht": 2018,
-    "artiesten": ["MC Ghost", "Beatmaker J"],
+    "name": "Gritty Streets",
+    "bpm": 140,
+    "durationSeconds": 205,
+    "yearOfRelease": 2018,
+    "artists": ["MC Ghost", "Beatmaker J"],
     "genres": ["Grime", "Rap"],
-    "spotify_url": "https://open.spotify.com/track/0eF1gG2hH3iI4jJ5kK6lL"
+    "spotifyUrl": "https://open.spotify.com/track/0eF1gG2hH3iI4jJ5kK6lL"
   },
   {
     "id": "c1a2b3c4-d5e6-7f8a-9b0c-1d2e3f4a5b6c",
-    "naam": "Disco Fever 3000",
-    "beats_per_minute": 126,
-    "duur_in_seconden": 340,
-    "jaar_uitgebracht": 1979,
-    "artiesten": ["The Glitter Band"],
+    "name": "Disco Fever 3000",
+    "bpm": 126,
+    "durationSeconds": 340,
+    "yearOfRelease": 1979,
+    "artists": ["The Glitter Band"],
     "genres": ["Disco", "Funk"],
-    "spotify_url": "https://open.spotify.com/track/7mN8oO9pP0qQ1rR2sS3tT"
+    "spotifyUrl": "https://open.spotify.com/track/7mN8oO9pP0qQ1rR2sS3tT"
   },
   {
     "id": "d9876543-210a-bcde-fghj-k9876543210a",
-    "naam": "Rainy Night in Tokyo",
-    "beats_per_minute": 88,
-    "duur_in_seconden": 255,
-    "jaar_uitgebracht": 2020,
-    "artiesten": ["Lo-Fi Samurai"],
+    "name": "Rainy Night in Tokyo",
+    "bpm": 88,
+    "durationSeconds": 255,
+    "yearOfRelease": 2020,
+    "artists": ["Lo-Fi Samurai"],
     "genres": ["Lofi Hip Hop", "Jazz"],
-    "spotify_url": "https://open.spotify.com/track/4uV5wW6xX7yY8zZ9aA0bB"
+    "spotifyUrl": "https://open.spotify.com/track/4uV5wW6xX7yY8zZ9aA0bB"
   },
   {
     "id": "e7b1a9c3-d5f4-4e2b-8a1d-6c8e9f0a1b2c",
-    "naam": "Mountain High",
-    "beats_per_minute": 132,
-    "duur_in_seconden": 228,
-    "jaar_uitgebracht": 2014,
-    "artiesten": ["The Folksters"],
+    "name": "Mountain High",
+    "bpm": 132,
+    "durationSeconds": 228,
+    "yearOfRelease": 2014,
+    "artists": ["The Folksters"],
     "genres": ["Folk", "Americana"],
-    "spotify_url": "https://open.spotify.com/track/1cC2dD3eE4fF5gG6hH7iI"
+    "spotifyUrl": "https://open.spotify.com/track/1cC2dD3eE4fF5gG6hH7iI"
   },
   {
     "id": "b1c2d3e4-f5a6-7890-bcde-f1234567890b",
-    "naam": "Digital Rain",
-    "beats_per_minute": 120,
-    "duur_in_seconden": 200,
-    "jaar_uitgebracht": 2025,
-    "artiesten": ["Cyber Mind"],
+    "name": "Digital Rain",
+    "bpm": 120,
+    "durationSeconds": 200,
+    "yearOfRelease": 2025,
+    "artists": ["Cyber Mind"],
     "genres": ["Cyberpunk", "Industrial"],
-    "spotify_url": "https://open.spotify.com/track/8jK9lL0mMnNoOpPqQrRsS"
+    "spotifyUrl": "https://open.spotify.com/track/8jK9lL0mMnNoOpPqQrRsS"
   },
   {
     "id": "f2e3d4c5-b6a7-4890-9876-543210fedcba",
-    "naam": "Smooth Operator",
-    "beats_per_minute": 92,
-    "duur_in_seconden": 288,
-    "jaar_uitgebracht": 1984,
-    "artiesten": ["Silk & Satin"],
+    "name": "Smooth Operator",
+    "bpm": 92,
+    "durationSeconds": 288,
+    "yearOfRelease": 1984,
+    "artists": ["Silk & Satin"],
     "genres": ["Jazz Fusion", "Soul"],
-    "spotify_url": "https://open.spotify.com/track/5tU6vV7wW8xX9yYzZaAbB"
+    "spotifyUrl": "https://open.spotify.com/track/5tU6vV7wW8xX9yYzZaAbB"
   },
   {
     "id": "3a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
-    "naam": "Rebel Pulse",
-    "beats_per_minute": 155,
-    "duur_in_seconden": 175,
-    "jaar_uitgebracht": 2002,
-    "artiesten": ["The Anarchists"],
+    "name": "Rebel Pulse",
+    "bpm": 155,
+    "durationSeconds": 175,
+    "yearOfRelease": 2002,
+    "artists": ["The Anarchists"],
     "genres": ["Punk Rock"],
-    "spotify_url": "https://open.spotify.com/track/2cC3dD4eE5fF6gG7hH8iI"
+    "spotifyUrl": "https://open.spotify.com/track/2cC3dD4eE5fF6gG7hH8iI"
   },
   {
     "id": "9a8b7c6d-5e4f-3210-fedc-ba0987654321",
-    "naam": "Morning Dew",
-    "beats_per_minute": 100,
-    "duur_in_seconden": 192,
-    "jaar_uitgebracht": 2021,
-    "artiesten": ["Willow Green"],
+    "name": "Morning Dew",
+    "bpm": 100,
+    "durationSeconds": 192,
+    "yearOfRelease": 2021,
+    "artists": ["Willow Green"],
     "genres": ["Singer-Songwriter", "Pop"],
-    "spotify_url": "https://open.spotify.com/track/9jK0lL1mMnNoOpPqQrRsS"
+    "spotifyUrl": "https://open.spotify.com/track/9jK0lL1mMnNoOpPqQrRsS"
   }
 ]
