@@ -1,3 +1,17 @@
 # Eindopdracht pgm-2
 
-## Door Arnout
+## Introduction
+
+## Installation
+
+## Feature Overview
+
+### Endpoints
+
+- 1
+- 2
+- ...
+
+### ...
+
+## Author: Arnout

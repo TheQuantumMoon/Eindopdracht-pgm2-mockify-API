@@ -1,3 +1,4 @@
+const { error } = require("console");
 const fs = require("fs");
 const path = require("path");
 
@@ -17,6 +18,23 @@ function writePlaylistsData(playlists) {
 
 function getPlaylists(req, res) {
   const playlists = getPlaylistsData();
+
+  switch (req.query.sort) {
+    case "asc":
+      break;
+
+    case "desc":
+      playlists.reverse();
+      break;
+
+    case "":
+    case undefined:
+      break;
+
+    default:
+      return res.status(422).json({ error: "Invalid query parameter" });
+  }
+
   return res.status(200).json(playlists);
 }
 
@@ -25,6 +43,14 @@ function getPlaylistById(req, res) {
   const playlists = getPlaylistsData();
   const playlist = playlists.find((playlist) => playlist.id === id);
   return res.status(200).json(playlist);
+}
+
+function addPlaylist(req, res) {
+  const playlists = getPlaylistsData();
+  const newPlaylist = { id: crypto.randomUUID(), ...req.body };
+  const newPlaylists = [...playlists, newPlaylist];
+  writePlaylistsData(newPlaylists);
+  return res.status(201).json(newPlaylist);
 }
 
 function updatePlaylist(req, res) {
@@ -36,12 +62,13 @@ function updatePlaylist(req, res) {
   return res.status(200).json(playlists[index]);
 }
 
-function addPlaylist(req, res) {
+function updatePlaylistProperty(req, res) {
+  const id = req.params.id;
   const playlists = getPlaylistsData();
-  const newPlaylist = { id: crypto.randomUUID(), ...req.body };
-  const newPlaylists = [...playlists, newPlaylist];
-  writePlaylistsData(newPlaylists);
-  return res.status(201).json(newPlaylist);
+  const index = playlists.findIndex((playlist) => playlist.id === id);
+  playlists[index] = { ...playlists[index], ...req.body };
+  writePlaylistsData(playlists);
+  return res.status(200).json(playlists[index]);
 }
 
 function removePlaylist(req, res) {
@@ -55,7 +82,8 @@ function removePlaylist(req, res) {
 module.exports = {
   getPlaylists,
   getPlaylistById,
-  updatePlaylist,
   addPlaylist,
+  updatePlaylist,
+  updatePlaylistProperty,
   removePlaylist,
 };

@@ -5,14 +5,14 @@ const path = require("path");
 //Moet nog worden aangepast
 //
 
-function getTrackData() {
+function getTracksData() {
   const trackFile = fs.readFileSync(
     path.join(__dirname, "..", "models", "tracks.json")
   );
   return JSON.parse(trackFile);
 }
 
-function writeTrackData(track) {
+function writeTracksData(track) {
   fs.writeFileSync(
     path.join(__dirname, "..", "models", "tracks.json"),
     JSON.stringify(track)
@@ -20,39 +20,63 @@ function writeTrackData(track) {
 }
 
 function getTracks(req, res) {
-  const tracks = getTrackData();
+  const tracks = getTracksData();
+  switch (req.query.sort) {
+    case "asc":
+      break;
+
+    case "desc":
+      playlists.reverse();
+      break;
+
+    case "":
+    case undefined:
+      break;
+
+    default:
+      return res.status(422).json({ error: "Invalid query parameter" });
+  }
   return res.status(200).json(tracks);
 }
 
 function getTrackById(req, res) {
   const id = req.params.id;
-  const tracks = getTrackData();
+  const tracks = getTracksData();
   const track = tracks.find((track) => track.id === id);
   return res.status(200).json(track);
 }
 
 function updateTrack(req, res) {
   const id = req.params.id;
-  const tracks = getTrackData();
+  const tracks = getTracksData();
   const index = tracks.findIndex((track) => track.id === id);
   tracks[index] = req.body;
-  writeTrackData(tracks);
+  writeTracksData(tracks);
   return res.status(200).json(tracks[index]);
 }
 
 function addTrack(req, res) {
-  const tracks = getTrackData();
+  const tracks = getTracksData();
   const newTrack = { id: crypto.randomUUID(), ...req.body };
   const newTracks = [...tracks, newTrack];
-  writeTrackData(newTracks);
+  writeTracksData(newTracks);
   return res.status(201).json(newTrack);
+}
+
+function updateTrackProperty(req, res) {
+  const id = req.params.id;
+  const tracks = getTracksData();
+  const index = tracks.findIndex((track) => track.id === id);
+  tracks[index] = { ...tracks[index], ...req.body };
+  writeTracksData(tracks);
+  return res.status(200).json(tracks[index]);
 }
 
 function removeTrack(req, res) {
   const id = req.params.id;
-  const tracks = getTrackData();
+  const tracks = getTracksData();
   const updatedTracks = tracks.filter((track) => track.id !== id);
-  writeTrackData(updatedTracks);
+  writeTracksData(updatedTracks);
   return res.status(200).json({});
 }
 
@@ -61,5 +85,6 @@ module.exports = {
   getTrackById,
   updateTrack,
   addTrack,
+  updateTrackProperty,
   removeTrack,
 };

@@ -2,10 +2,16 @@ const express = require("express");
 const playlistsController = require("../controllers/playlists.controller");
 const router = express.Router();
 
-router.get("/", playlistsController.getPlaylists);
-router.get("/:id", playlistsController.getPlaylistById);
-router.put("/:id", playlistsController.updatePlaylist);
-router.post("/", playlistsController.addPlaylist);
-router.delete("/:id", playlistsController.removePlaylist);
+router
+  .route("/")
+  .get(playlistsController.getPlaylists)
+  .post(playlistsController.addPlaylist);
+
+router
+  .route("/:id")
+  .get(playlistsController.getPlaylistById)
+  .put(playlistsController.updatePlaylist)
+  .patch(playlistsController.updatePlaylistProperty)
+  .delete(playlistsController.removePlaylist);
 
 module.exports = router;
