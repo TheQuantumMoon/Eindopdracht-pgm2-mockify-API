@@ -1,1 +1,222 @@
-[{"id":"7b2e4f1a-9c3d-4e5b-8f2a-1d6c8e9f0a1b","name":"Midnight Echoes","bpm":124,"durationSeconds":215,"yearOfRelease":2023,"artists":["Luna Ray","The Orbiters"],"genres":["Synthwave","Electronic"],"spotifyUrl":"https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2"},{"id":"a1d2c3b4-e5f6-4a5b-bcde-f1234567890a","name":"Dusty Road Blues","bpm":82,"durationSeconds":198,"yearOfRelease":1998,"artists":["Silas 'Old' Miller"],"genres":["Blues","Acoustic"],"spotifyUrl":"https://open.spotify.com/track/5vT3xPio9zSHm6vY6Y1T3"},{"id":"f8e7d6c5-b4a3-4210-9876-543210abcdef","name":"Neon Velocity","bpm":174,"durationSeconds":242,"yearOfRelease":2021,"artists":["Hyperdrive"],"genres":["Drum and Bass"],"spotifyUrl":"https://open.spotify.com/track/2fG8hRjo0zSHm6vY6Y2R4"},{"id":"312e4567-e89b-12d3-a456-426614174000","name":"Zandloper","bpm":95,"durationSeconds":185,"yearOfRelease":2015,"artists":["De Schaduw"],"genres":["Nederhop","Lofi"],"spotifyUrl":"https://open.spotify.com/track/1aB2c3D4e5F6g7H8i9J0k"},{"id":"927461bc-3d1f-4f2a-a9e1-123456789abc","name":"Solar Flare","bpm":128,"durationSeconds":310,"yearOfRelease":2019,"artists":["DJ Nova","Nebula"],"genres":["Trance","Techno"],"spotifyUrl":"https://open.spotify.com/track/3mN4oPqrStuvWxYzAbCdEf"},{"id":"550e8400-e29b-41d4-a716-446655440000","name":"Broken Coffee Machine","bpm":110,"durationSeconds":145,"yearOfRelease":2022,"artists":["The Indie Kids"],"genres":["Indie Rock","Lo-fi"],"spotifyUrl":"https://open.spotify.com/track/6gH7iJ8kL9mN0oP1qR2sT"},{"id":"62b3c4d5-e6f7-48a9-b0c1-d2e3f4a5b6c7","name":"Arctic Winds","bpm":60,"durationSeconds":420,"yearOfRelease":2010,"artists":["Polaris Ensemble"],"genres":["Ambient","Classical"],"spotifyUrl":"https://open.spotify.com/track/8vW9xY0zA1b2c3d4e5f6g"},{"id":"11223344-5566-7788-9900-aabbccddeeff","name":"Concrete Jungle","bpm":90,"durationSeconds":230,"yearOfRelease":1994,"artists":["Urban Prophet"],"genres":["Hip-Hop","East Coast"],"spotifyUrl":"https://open.spotify.com/track/1kL2mM3nN4oO5pP6qQ7rR"},{"id":"d4735e3a-2111-47d5-86f5-4746c1f1f3a2","name":"Salsa del Sol","bpm":105,"durationSeconds":275,"yearOfRelease":2005,"artists":["Carlos & The Kings"],"genres":["Latin","Salsa"],"spotifyUrl":"https://open.spotify.com/track/9sT0uU1vV2wW3xX4yY5zZ"},{"id":"bc822920-561b-426c-9467-36e76550257e","name":"Thundershock","bpm":160,"durationSeconds":190,"yearOfRelease":1985,"artists":["Steel Lightning"],"genres":["Heavy Metal","Hard Rock"],"spotifyUrl":"https://open.spotify.com/track/2aB3cD4eF5gH6iJ7kL8mN"},{"id":"e2e94770-4966-4f40-8f64-47f2023b3711","name":"Summer Breeze","bpm":118,"durationSeconds":210,"yearOfRelease":2024,"artists":["Sunshade"],"genres":["Pop","Deep House"],"spotifyUrl":"https://open.spotify.com/track/5oP6qQ7rR8sS9tT0uU1vV"},{"id":"f5f1f2f3-f4f5-f6f7-f8f9-f0f1f2f3f4f5","name":"Violin Whisper","bpm":75,"durationSeconds":312,"yearOfRelease":2012,"artists":["Elena Volkov"],"genres":["Classical","Cinematic"],"spotifyUrl":"https://open.spotify.com/track/3wX4yY5zZ6aA7bB8cC9dD"},{"id":"a9b8c7d6-e5f4-3210-fedc-ba9876543210","name":"Gritty Streets","bpm":140,"durationSeconds":205,"yearOfRelease":2018,"artists":["MC Ghost","Beatmaker J"],"genres":["Grime","Rap"],"spotifyUrl":"https://open.spotify.com/track/0eF1gG2hH3iI4jJ5kK6lL"},{"id":"c1a2b3c4-d5e6-7f8a-9b0c-1d2e3f4a5b6c","name":"Disco Fever 3000","bpm":126,"durationSeconds":340,"yearOfRelease":1979,"artists":["The Glitter Band"],"genres":["Disco","Funk"],"spotifyUrl":"https://open.spotify.com/track/7mN8oO9pP0qQ1rR2sS3tT"},{"id":"d9876543-210a-bcde-fghj-k9876543210a","name":"Rainy Night in Tokyo","bpm":88,"durationSeconds":255,"yearOfRelease":2020,"artists":["Lo-Fi Samurai"],"genres":["Lofi Hip Hop","Jazz"],"spotifyUrl":"https://open.spotify.com/track/4uV5wW6xX7yY8zZ9aA0bB"},{"id":"e7b1a9c3-d5f4-4e2b-8a1d-6c8e9f0a1b2c","name":"Mountain High","bpm":132,"durationSeconds":228,"yearOfRelease":2014,"artists":["The Folksters"],"genres":["Folk","Americana"],"spotifyUrl":"https://open.spotify.com/track/1cC2dD3eE4fF5gG6hH7iI"},{"id":"b1c2d3e4-f5a6-7890-bcde-f1234567890b","name":"Digital Rain","bpm":120,"durationSeconds":200,"yearOfRelease":2025,"artists":["Cyber Mind"],"genres":["Cyberpunk","Industrial"],"spotifyUrl":"https://open.spotify.com/track/8jK9lL0mMnNoOpPqQrRsS"},{"id":"f2e3d4c5-b6a7-4890-9876-543210fedcba","name":"Smooth Operator","bpm":92,"durationSeconds":288,"yearOfRelease":1984,"artists":["Silk & Satin"],"genres":["Jazz Fusion","Soul"],"spotifyUrl":"https://open.spotify.com/track/5tU6vV7wW8xX9yYzZaAbB"},{"id":"3a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d","name":"Rebel Pulse","bpm":155,"durationSeconds":175,"yearOfRelease":2002,"artists":["The Anarchists"],"genres":["Punk Rock"],"spotifyUrl":"https://open.spotify.com/track/2cC3dD4eE5fF6gG7hH8iI"},{"id":"9a8b7c6d-5e4f-3210-fedc-ba0987654321","name":"Morning Dew","bpm":100,"durationSeconds":192,"yearOfRelease":2021,"artists":["Willow Green"],"genres":["Singer-Songwriter","Pop"],"spotifyUrl":"https://open.spotify.com/track/9jK0lL1mMnNoOpPqQrRsS"},{"id":"54be39c6-5678-4aac-a73f-f049c030e23b","name":"Konijn sounds","bpm":-5,"durationSeconds":215,"yearOfRelease":2023,"artists":["Luna Ray","The Orbiters"],"genres":["Synthwave","Electronic"],"spotifyUrl":"https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2"},{"id":"konijn","name":"Konijn sounds","bpm":5,"durationSeconds":215,"yearOfRelease":2023,"artists":["Luna Ray","The Orbiters"],"genres":["Synthwave","Electronic"],"spotifyUrl":"https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2"},{"id":"9e54fcd1-0e94-422e-a215-319d90683b88","name":"Konijn sounds","bpm":5,"durationSeconds":215,"yearOfRelease":2023,"artists":["Luna Ray","The Orbiters"],"genres":["Synthwave","Electronic"],"spotifyUrl":"https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2"},{"name":"Konijn sounds","bpm":5,"durationSeconds":215,"yearOfRelease":2023,"artists":["Luna Ray","The Orbiters"],"genres":["Synthwave","Electronic"],"spotifyUrl":"https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2","id":"9a2adbb5-f30b-4705-98ca-3de6a89a7bd0"},{"name":"Konijn sounds","bpm":5,"durationSeconds":215,"yearOfRelease":2023,"artists":["Luna Ray","The Orbiters"],"genres":["Synthwave","Electronic"],"spotifyUrl":"https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2","id":"eabe5fe2-06d0-4679-b82d-9459ec4d46cb"},{"id":"9c611198-b3e2-45db-bf0c-165083786d4d","name":"Konijn sounds","bpm":5,"durationSeconds":215,"yearOfRelease":2023,"artists":["Luna Ray","The Orbiters"],"genres":["Synthwave","Electronic"],"spotifyUrl":"https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2"},{"id":"fe9dbe20-560b-47e0-a341-6a91dbc6e85e","name":"Konijn sounds","bpm":5,"durationSeconds":215,"yearOfRelease":2023,"artists":["Luna Ray","The Orbiters"],"genres":["Synthwave","Electronic"],"spotifyUrl":"https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2"}]
+[
+  {
+    "id": "7b2e4f1a-9c3d-4e5b-8f2a-1d6c8e9f0a1b",
+    "name": "Midnight Echoes",
+    "bpm": 124,
+    "durationSeconds": 215,
+    "yearOfRelease": 2023,
+    "artists": ["Luna Ray", "The Orbiters"],
+    "genres": ["Synthwave", "Electronic"],
+    "spotifyUrl": "https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2"
+  },
+  {
+    "id": "a1d2c3b4-e5f6-4a5b-bcde-f1234567890a",
+    "name": "Dusty Road Blues",
+    "bpm": 82,
+    "durationSeconds": 198,
+    "yearOfRelease": 1998,
+    "artists": ["Silas 'Old' Miller"],
+    "genres": ["Blues", "Acoustic"],
+    "spotifyUrl": "https://open.spotify.com/track/5vT3xPio9zSHm6vY6Y1T3"
+  },
+  {
+    "id": "f8e7d6c5-b4a3-4210-9876-543210abcdef",
+    "name": "Neon Velocity",
+    "bpm": 174,
+    "durationSeconds": 242,
+    "yearOfRelease": 2021,
+    "artists": ["Hyperdrive"],
+    "genres": ["Drum and Bass"],
+    "spotifyUrl": "https://open.spotify.com/track/2fG8hRjo0zSHm6vY6Y2R4"
+  },
+  {
+    "id": "312e4567-e89b-12d3-a456-426614174000",
+    "name": "Zandloper",
+    "bpm": 95,
+    "durationSeconds": 185,
+    "yearOfRelease": 2015,
+    "artists": ["De Schaduw"],
+    "genres": ["Nederhop", "Lofi"],
+    "spotifyUrl": "https://open.spotify.com/track/1aB2c3D4e5F6g7H8i9J0k"
+  },
+  {
+    "id": "927461bc-3d1f-4f2a-a9e1-123456789abc",
+    "name": "Solar Flare",
+    "bpm": 128,
+    "durationSeconds": 310,
+    "yearOfRelease": 2019,
+    "artists": ["DJ Nova", "Nebula"],
+    "genres": ["Trance", "Techno"],
+    "spotifyUrl": "https://open.spotify.com/track/3mN4oPqrStuvWxYzAbCdEf"
+  },
+  {
+    "id": "550e8400-e29b-41d4-a716-446655440000",
+    "name": "Broken Coffee Machine",
+    "bpm": 110,
+    "durationSeconds": 145,
+    "yearOfRelease": 2022,
+    "artists": ["The Indie Kids"],
+    "genres": ["Indie Rock", "Lo-fi"],
+    "spotifyUrl": "https://open.spotify.com/track/6gH7iJ8kL9mN0oP1qR2sT"
+  },
+  {
+    "id": "62b3c4d5-e6f7-48a9-b0c1-d2e3f4a5b6c7",
+    "name": "Arctic Winds",
+    "bpm": 60,
+    "durationSeconds": 420,
+    "yearOfRelease": 2010,
+    "artists": ["Polaris Ensemble"],
+    "genres": ["Ambient", "Classical"],
+    "spotifyUrl": "https://open.spotify.com/track/8vW9xY0zA1b2c3d4e5f6g"
+  },
+  {
+    "id": "11223344-5566-7788-9900-aabbccddeeff",
+    "name": "Concrete Jungle",
+    "bpm": 90,
+    "durationSeconds": 230,
+    "yearOfRelease": 1994,
+    "artists": ["Urban Prophet"],
+    "genres": ["Hip-Hop", "East Coast"],
+    "spotifyUrl": "https://open.spotify.com/track/1kL2mM3nN4oO5pP6qQ7rR"
+  },
+  {
+    "id": "d4735e3a-2111-47d5-86f5-4746c1f1f3a2",
+    "name": "Salsa del Sol",
+    "bpm": 105,
+    "durationSeconds": 275,
+    "yearOfRelease": 2005,
+    "artists": ["Carlos & The Kings"],
+    "genres": ["Latin", "Salsa"],
+    "spotifyUrl": "https://open.spotify.com/track/9sT0uU1vV2wW3xX4yY5zZ"
+  },
+  {
+    "id": "bc822920-561b-426c-9467-36e76550257e",
+    "name": "Thundershock",
+    "bpm": 160,
+    "durationSeconds": 190,
+    "yearOfRelease": 1985,
+    "artists": ["Steel Lightning"],
+    "genres": ["Heavy Metal", "Hard Rock"],
+    "spotifyUrl": "https://open.spotify.com/track/2aB3cD4eF5gH6iJ7kL8mN"
+  },
+  {
+    "id": "e2e94770-4966-4f40-8f64-47f2023b3711",
+    "name": "Summer Breeze",
+    "bpm": 118,
+    "durationSeconds": 210,
+    "yearOfRelease": 2024,
+    "artists": ["Sunshade"],
+    "genres": ["Pop", "Deep House"],
+    "spotifyUrl": "https://open.spotify.com/track/5oP6qQ7rR8sS9tT0uU1vV"
+  },
+  {
+    "id": "f5f1f2f3-f4f5-f6f7-f8f9-f0f1f2f3f4f5",
+    "name": "Violin Whisper",
+    "bpm": 75,
+    "durationSeconds": 312,
+    "yearOfRelease": 2012,
+    "artists": ["Elena Volkov"],
+    "genres": ["Classical", "Cinematic"],
+    "spotifyUrl": "https://open.spotify.com/track/3wX4yY5zZ6aA7bB8cC9dD"
+  },
+  {
+    "id": "a9b8c7d6-e5f4-3210-fedc-ba9876543210",
+    "name": "Gritty Streets",
+    "bpm": 140,
+    "durationSeconds": 205,
+    "yearOfRelease": 2018,
+    "artists": ["MC Ghost", "Beatmaker J"],
+    "genres": ["Grime", "Rap"],
+    "spotifyUrl": "https://open.spotify.com/track/0eF1gG2hH3iI4jJ5kK6lL"
+  },
+  {
+    "id": "c1a2b3c4-d5e6-7f8a-9b0c-1d2e3f4a5b6c",
+    "name": "Disco Fever 3000",
+    "bpm": 126,
+    "durationSeconds": 340,
+    "yearOfRelease": 1979,
+    "artists": ["The Glitter Band"],
+    "genres": ["Disco", "Funk"],
+    "spotifyUrl": "https://open.spotify.com/track/7mN8oO9pP0qQ1rR2sS3tT"
+  },
+  {
+    "id": "d9876543-210a-bcde-fghj-k9876543210a",
+    "name": "Rainy Night in Tokyo",
+    "bpm": 88,
+    "durationSeconds": 255,
+    "yearOfRelease": 2020,
+    "artists": ["Lo-Fi Samurai"],
+    "genres": ["Lofi Hip Hop", "Jazz"],
+    "spotifyUrl": "https://open.spotify.com/track/4uV5wW6xX7yY8zZ9aA0bB"
+  },
+  {
+    "id": "e7b1a9c3-d5f4-4e2b-8a1d-6c8e9f0a1b2c",
+    "name": "Mountain High",
+    "bpm": 132,
+    "durationSeconds": 228,
+    "yearOfRelease": 2014,
+    "artists": ["The Folksters"],
+    "genres": ["Folk", "Americana"],
+    "spotifyUrl": "https://open.spotify.com/track/1cC2dD3eE4fF5gG6hH7iI"
+  },
+  {
+    "id": "b1c2d3e4-f5a6-7890-bcde-f1234567890b",
+    "name": "Digital Rain",
+    "bpm": 120,
+    "durationSeconds": 200,
+    "yearOfRelease": 2025,
+    "artists": ["Cyber Mind"],
+    "genres": ["Cyberpunk", "Industrial"],
+    "spotifyUrl": "https://open.spotify.com/track/8jK9lL0mMnNoOpPqQrRsS"
+  },
+  {
+    "id": "f2e3d4c5-b6a7-4890-9876-543210fedcba",
+    "name": "Smooth Operator",
+    "bpm": 92,
+    "durationSeconds": 288,
+    "yearOfRelease": 1984,
+    "artists": ["Silk & Satin"],
+    "genres": ["Jazz Fusion", "Soul"],
+    "spotifyUrl": "https://open.spotify.com/track/5tU6vV7wW8xX9yYzZaAbB"
+  },
+  {
+    "id": "3a1b2c3d-4e5f-6a7b-8c9d-0e1f2a3b4c5d",
+    "name": "Rebel Pulse",
+    "bpm": 155,
+    "durationSeconds": 175,
+    "yearOfRelease": 2002,
+    "artists": ["The Anarchists"],
+    "genres": ["Punk Rock"],
+    "spotifyUrl": "https://open.spotify.com/track/2cC3dD4eE5fF6gG7hH8iI"
+  },
+  {
+    "id": "9a8b7c6d-5e4f-3210-fedc-ba0987654321",
+    "name": "Morning Dew",
+    "bpm": 100,
+    "durationSeconds": 192,
+    "yearOfRelease": 2021,
+    "artists": ["Willow Green"],
+    "genres": ["Singer-Songwriter", "Pop"],
+    "spotifyUrl": "https://open.spotify.com/track/9jK0lL1mMnNoOpPqQrRsS"
+  },
+  {
+    "id": "83fb747d-e4b1-4c5d-8f0b-99c9ce53dd10",
+    "name": "Konijn sounds",
+    "bpm": 5,
+    "durationSeconds": 215,
+    "yearOfRelease": 2023,
+    "artists": ["Luna Ray", "The Orbiters"],
+    "genres": ["Electronic"],
+    "spotifyUrl": "https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2"
+  },
+  {
+    "id": "120ef428-195c-4443-9a75-a57c63d77186",
+    "name": "Konijn sounds",
+    "bpm": 5,
+    "durationSeconds": 215,
+    "yearOfRelease": 2023,
+    "artists": ["Luna Ray", "The Orbiters"],
+    "genres": ["Electronic"],
+    "spotifyUrl": "https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2"
+  }
+]

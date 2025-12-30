@@ -34,6 +34,7 @@ function writeTracksData(track) {
 // GET ------------------------------------------------------------
 function getTracks(req, res) {
   const tracks = getTracksData();
+  // switch moet nog worden afgewerkt, is nog onduidelijk
   switch (req.query.sort) {
     case "asc":
       break;
@@ -56,7 +57,7 @@ function getTrackById(req, res) {
   const track = tracks.find((track) => track.id === id);
   // validation
   if (!track) {
-    return res.status(404).json({});
+    return res.status(404).json({ error: "ID does not exist" });
   }
   return res.status(200).json(track);
 }
@@ -64,9 +65,10 @@ function getTrackById(req, res) {
 // POST ------------------------------------------------------------
 function addTrack(req, res) {
   // joi validation
-  const { error } = trackSchema.validate(req.body);
+  const { error } = trackSchema.validate(req.body, { abortEarly: false });
   if (error) {
-    return res.status(400).json(error);
+    const errors = error.details.map((detail) => detail.message);
+    return res.status(400).json({ error: errors });
   }
   const tracks = getTracksData();
   delete req.body.id;
@@ -79,9 +81,10 @@ function addTrack(req, res) {
 // PUT /:id ------------------------------------------------------------
 function updateTrack(req, res) {
   // joi validation
-  const { error } = trackSchemaPlusID.validate(req.body);
+  const { error } = trackSchemaPlusID.validate(req.body, { abortEarly: false });
   if (error) {
-    return res.status(400).json(error);
+    const errors = error.details.map((detail) => detail.message);
+    return res.status(400).json({ error: errors });
   }
   const id = req.params.id;
   const tracks = getTracksData();
@@ -98,9 +101,10 @@ function updateTrack(req, res) {
 // PATCH /:id ------------------------------------------------------------
 function updateTrackProperty(req, res) {
   // joi validation
-  const { error } = trackSchemaPlusID.validate(req.body);
+  const { error } = trackSchemaPlusID.validate(req.body, { abortEarly: false });
   if (error) {
-    return res.status(400).json(error);
+    const errors = error.details.map((detail) => detail.message);
+    return res.status(400).json({ error: errors });
   }
   const id = req.params.id;
   const tracks = getTracksData();
