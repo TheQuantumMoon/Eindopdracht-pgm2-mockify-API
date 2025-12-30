@@ -24,15 +24,12 @@ function getTracks(req, res) {
   switch (req.query.sort) {
     case "asc":
       break;
-
     case "desc":
-      playlists.reverse();
+      tracks.reverse();
       break;
-
     case "":
     case undefined:
       break;
-
     default:
       return res.status(422).json({ error: "Invalid query parameter" });
   }
@@ -43,16 +40,10 @@ function getTrackById(req, res) {
   const id = req.params.id;
   const tracks = getTracksData();
   const track = tracks.find((track) => track.id === id);
+  if (!track) {
+    return res.status(404).json({});
+  }
   return res.status(200).json(track);
-}
-
-function updateTrack(req, res) {
-  const id = req.params.id;
-  const tracks = getTracksData();
-  const index = tracks.findIndex((track) => track.id === id);
-  tracks[index] = req.body;
-  writeTracksData(tracks);
-  return res.status(200).json(tracks[index]);
 }
 
 function addTrack(req, res) {
@@ -63,10 +54,25 @@ function addTrack(req, res) {
   return res.status(201).json(newTrack);
 }
 
+function updateTrack(req, res) {
+  const id = req.params.id;
+  const tracks = getTracksData();
+  const index = tracks.findIndex((track) => track.id === id);
+  if (index === -1) {
+    return res.status(404).json({});
+  }
+  tracks[index] = req.body;
+  writeTracksData(tracks);
+  return res.status(200).json(tracks[index]);
+}
+
 function updateTrackProperty(req, res) {
   const id = req.params.id;
   const tracks = getTracksData();
   const index = tracks.findIndex((track) => track.id === id);
+  if (index === -1) {
+    return res.status(404).json({});
+  }
   tracks[index] = { ...tracks[index], ...req.body };
   writeTracksData(tracks);
   return res.status(200).json(tracks[index]);
@@ -76,6 +82,9 @@ function removeTrack(req, res) {
   const id = req.params.id;
   const tracks = getTracksData();
   const updatedTracks = tracks.filter((track) => track.id !== id);
+  if (updatedTracks.length === tracks.length) {
+    return res.status(404).json({});
+  }
   writeTracksData(updatedTracks);
   return res.status(200).json({});
 }
@@ -83,8 +92,8 @@ function removeTrack(req, res) {
 module.exports = {
   getTracks,
   getTrackById,
-  updateTrack,
   addTrack,
+  updateTrack,
   updateTrackProperty,
   removeTrack,
 };
