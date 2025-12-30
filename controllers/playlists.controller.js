@@ -91,7 +91,7 @@ function updatePlaylist(req, res) {
   const index = playlists.findIndex((playlist) => playlist.id === id);
   // validation
   if (index === -1) {
-    return res.status(404).json({});
+    return res.status(404).json({ error: "ID does not exist" });
   }
   playlists[index] = req.body;
   writePlaylistsData(playlists);
@@ -113,7 +113,7 @@ function updatePlaylistProperty(req, res) {
   const index = playlists.findIndex((playlist) => playlist.id === id);
   // validation
   if (index === -1) {
-    return res.status(404).json({});
+    return res.status(404).json({ error: "ID does not exist" });
   }
   playlists[index] = { ...playlists[index], ...req.body };
   writePlaylistsData(playlists);
@@ -127,7 +127,7 @@ function removePlaylist(req, res) {
   const updatedPlaylists = playlists.filter((playlist) => playlist.id !== id);
   // validation
   if (updatedPlaylists.length === playlists.length) {
-    return res.status(404).json({});
+    return res.status(404).json({ error: "ID does not exist" });
   }
   writePlaylistsData(updatedPlaylists);
   return res.status(200).json({});

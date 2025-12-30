@@ -198,25 +198,5 @@
     "artists": ["Willow Green"],
     "genres": ["Singer-Songwriter", "Pop"],
     "spotifyUrl": "https://open.spotify.com/track/9jK0lL1mMnNoOpPqQrRsS"
-  },
-  {
-    "id": "83fb747d-e4b1-4c5d-8f0b-99c9ce53dd10",
-    "name": "Konijn sounds",
-    "bpm": 5,
-    "durationSeconds": 215,
-    "yearOfRelease": 2023,
-    "artists": ["Luna Ray", "The Orbiters"],
-    "genres": ["Electronic"],
-    "spotifyUrl": "https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2"
-  },
-  {
-    "id": "120ef428-195c-4443-9a75-a57c63d77186",
-    "name": "Konijn sounds",
-    "bpm": 5,
-    "durationSeconds": 215,
-    "yearOfRelease": 2023,
-    "artists": ["Luna Ray", "The Orbiters"],
-    "genres": ["Electronic"],
-    "spotifyUrl": "https://open.spotify.com/track/4uLU6vSio9zSHm6vY6Y0S2"
   }
 ]

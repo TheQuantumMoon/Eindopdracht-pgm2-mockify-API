@@ -91,7 +91,7 @@ function updateTrack(req, res) {
   const index = tracks.findIndex((track) => track.id === id);
   // validation
   if (index === -1) {
-    return res.status(404).json({});
+    return res.status(404).json({ error: "ID does not exist" });
   }
   tracks[index] = req.body;
   writeTracksData(tracks);
@@ -111,7 +111,7 @@ function updateTrackProperty(req, res) {
   const index = tracks.findIndex((track) => track.id === id);
   // validation
   if (index === -1) {
-    return res.status(404).json({});
+    return res.status(404).json({ error: "ID does not exist" });
   }
   tracks[index] = { ...tracks[index], ...req.body };
   writeTracksData(tracks);
@@ -125,7 +125,7 @@ function removeTrack(req, res) {
   const updatedTracks = tracks.filter((track) => track.id !== id);
   // validation
   if (updatedTracks.length === tracks.length) {
-    return res.status(404).json({});
+    return res.status(404).json({ error: "ID does not exist" });
   }
   writeTracksData(updatedTracks);
   return res.status(200).json({});
