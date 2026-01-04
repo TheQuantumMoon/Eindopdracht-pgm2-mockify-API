@@ -16,6 +16,15 @@ const trackSchema = Joi.object({
 const trackSchemaPlusID = trackSchema.keys({
   id: Joi.string().uuid().required(),
 });
+const trackSchemaOptional = Joi.object({
+  name: Joi.string(),
+  bpm: Joi.number().min(0),
+  durationSeconds: Joi.number().min(0),
+  yearOfRelease: Joi.number().max(new Date().getFullYear()),
+  artists: Joi.array().items(Joi.string().required()),
+  genres: Joi.array().items(Joi.string().required()),
+  spotifyUrl: Joi.string().uri(),
+}).unknown();
 
 // controller helpers
 function getTracksData() {
@@ -101,7 +110,9 @@ function updateTrack(req, res) {
 // PATCH /:id ------------------------------------------------------------
 function updateTrackProperty(req, res) {
   // joi validation
-  const { error } = trackSchemaPlusID.validate(req.body, { abortEarly: false });
+  const { error } = trackSchemaOptional.validate(req.body, {
+    abortEarly: false,
+  });
   if (error) {
     const errors = error.details.map((detail) => detail.message);
     return res.status(400).json({ error: errors });
@@ -113,6 +124,7 @@ function updateTrackProperty(req, res) {
   if (index === -1) {
     return res.status(404).json({ error: "ID does not exist" });
   }
+  delete req.body.id;
   tracks[index] = { ...tracks[index], ...req.body };
   writeTracksData(tracks);
   return res.status(200).json(tracks[index]);

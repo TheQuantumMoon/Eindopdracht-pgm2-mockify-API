@@ -8,12 +8,19 @@ const playlistSchema = Joi.object({
   name: Joi.string().required(),
   description: Joi.string().required(),
   author: Joi.string().required(),
-  visibility: Joi.string().valid("public", "private"),
+  visibility: Joi.string().valid("public", "private").required(),
   spotifyUrl: Joi.string().uri().required(),
 }).unknown();
 const playlistSchemaPlusID = playlistSchema.keys({
   id: Joi.string().uuid().required(),
 });
+const playlistSchemaOptional = Joi.object({
+  name: Joi.string(),
+  description: Joi.string(),
+  author: Joi.string(),
+  visibility: Joi.string().valid("public", "private"),
+  spotifyUrl: Joi.string().uri(),
+}).unknown();
 
 // controller helpers
 function getPlaylistsData() {
@@ -101,7 +108,7 @@ function updatePlaylist(req, res) {
 // PATCH /:id ------------------------------------------------------------
 function updatePlaylistProperty(req, res) {
   // joi validation
-  const { error } = playlistSchemaPlusID.validate(req.body, {
+  const { error } = playlistSchemaOptional.validate(req.body, {
     abortEarly: false,
   });
   if (error) {
@@ -115,6 +122,7 @@ function updatePlaylistProperty(req, res) {
   if (index === -1) {
     return res.status(404).json({ error: "ID does not exist" });
   }
+  delete req.body.id;
   playlists[index] = { ...playlists[index], ...req.body };
   writePlaylistsData(playlists);
   return res.status(200).json(playlists[index]);
