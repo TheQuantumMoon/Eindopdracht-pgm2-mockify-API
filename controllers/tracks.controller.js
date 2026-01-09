@@ -1,30 +1,7 @@
 const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
-const Joi = require("joi");
-
-// joi schemas
-const trackSchema = Joi.object({
-  name: Joi.string().required(),
-  bpm: Joi.number().min(0).required(),
-  durationSeconds: Joi.number().min(0).required(),
-  yearOfRelease: Joi.number().max(new Date().getFullYear()).required(),
-  artists: Joi.array().items(Joi.string().required()).required(),
-  genres: Joi.array().items(Joi.string().required()).required(),
-  spotifyUrl: Joi.string().uri().required(),
-}).unknown();
-const trackSchemaPlusID = trackSchema.keys({
-  id: Joi.string().uuid().required(),
-});
-const trackSchemaOptional = Joi.object({
-  name: Joi.string(),
-  bpm: Joi.number().min(0),
-  durationSeconds: Joi.number().min(0),
-  yearOfRelease: Joi.number().max(new Date().getFullYear()),
-  artists: Joi.array().items(Joi.string().required()),
-  genres: Joi.array().items(Joi.string().required()),
-  spotifyUrl: Joi.string().uri(),
-}).unknown();
+const joi = require("../schemas/tracks.schemas");
 
 // controller helpers
 function getTracksData() {
@@ -43,12 +20,12 @@ function writeTracksData(track) {
 // GET ------------------------------------------------------------
 function getTracks(req, res) {
   const tracks = getTracksData();
-  // switch moet nog worden afgewerkt, is nog onduidelijk
   switch (req.query.sort) {
     case "asc":
+      tracks.sort((a, b) => a.name.localeCompare(b.name));
       break;
     case "desc":
-      tracks.reverse();
+      tracks.sort((a, b) => -a.name.localeCompare(b.name));
       break;
     case "":
     case undefined:
@@ -74,7 +51,7 @@ function getTrackById(req, res) {
 // POST ------------------------------------------------------------
 function addTrack(req, res) {
   // joi validation
-  const { error } = trackSchema.validate(req.body, { abortEarly: false });
+  const { error } = joi.trackSchema.validate(req.body, joi.config);
   if (error) {
     const errors = error.details.map((detail) => detail.message);
     return res.status(400).json({ error: errors });
@@ -90,7 +67,7 @@ function addTrack(req, res) {
 // PUT /:id ------------------------------------------------------------
 function updateTrack(req, res) {
   // joi validation
-  const { error } = trackSchemaPlusID.validate(req.body, { abortEarly: false });
+  const { error } = joi.trackSchemaPlusID.validate(req.body, joi.config);
   if (error) {
     const errors = error.details.map((detail) => detail.message);
     return res.status(400).json({ error: errors });
@@ -110,9 +87,7 @@ function updateTrack(req, res) {
 // PATCH /:id ------------------------------------------------------------
 function updateTrackProperty(req, res) {
   // joi validation
-  const { error } = trackSchemaOptional.validate(req.body, {
-    abortEarly: false,
-  });
+  const { error } = joi.trackSchemaOptional.validate(req.body, joi.config);
   if (error) {
     const errors = error.details.map((detail) => detail.message);
     return res.status(400).json({ error: errors });
