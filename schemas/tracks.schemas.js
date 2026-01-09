@@ -1,7 +1,7 @@
 const Joi = require("joi");
 
 // config for all joi validations
-const config = { abortEarly: false, convert: false };
+const config = { abortEarly: false, convert: false, stripUnknown: true };
 
 // POST
 const trackSchema = Joi.object({
@@ -12,7 +12,7 @@ const trackSchema = Joi.object({
   artists: Joi.array().items(Joi.string().required()).required(),
   genres: Joi.array().items(Joi.string().required()).required(),
   spotifyUrl: Joi.string().uri().required(),
-}).unknown();
+});
 
 // PUT /:id
 const trackSchemaPlusID = trackSchema.keys({
@@ -28,7 +28,7 @@ const trackSchemaOptional = Joi.object({
   artists: Joi.array().items(Joi.string().required()),
   genres: Joi.array().items(Joi.string().required()),
   spotifyUrl: Joi.string().uri(),
-}).unknown();
+});
 
 module.exports = {
   trackSchema,

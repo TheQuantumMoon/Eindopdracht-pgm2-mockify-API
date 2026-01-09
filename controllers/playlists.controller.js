@@ -16,6 +16,9 @@ function writePlaylistsData(playlists) {
     JSON.stringify(playlists)
   );
 }
+function deleteUnwantedProperties(object) {
+  const wantedProperties = [];
+}
 
 // GET ------------------------------------------------------------
 function getPlaylists(req, res) {

@@ -51,14 +51,13 @@ function getTrackById(req, res) {
 // POST ------------------------------------------------------------
 function addTrack(req, res) {
   // joi validation
-  const { error } = joi.trackSchema.validate(req.body, joi.config);
+  const { error, value } = joi.trackSchema.validate(req.body, joi.config);
   if (error) {
     const errors = error.details.map((detail) => detail.message);
     return res.status(400).json({ error: errors });
   }
   const tracks = getTracksData();
-  delete req.body.id;
-  const newTrack = { id: crypto.randomUUID(), ...req.body };
+  const newTrack = { id: crypto.randomUUID(), ...value };
   const newTracks = [...tracks, newTrack];
   writeTracksData(newTracks);
   return res.status(201).json(newTrack);
@@ -67,7 +66,7 @@ function addTrack(req, res) {
 // PUT /:id ------------------------------------------------------------
 function updateTrack(req, res) {
   // joi validation
-  const { error } = joi.trackSchemaPlusID.validate(req.body, joi.config);
+  const { error, value } = joi.trackSchemaPlusID.validate(req.body, joi.config);
   if (error) {
     const errors = error.details.map((detail) => detail.message);
     return res.status(400).json({ error: errors });
@@ -79,7 +78,7 @@ function updateTrack(req, res) {
   if (index === -1) {
     return res.status(404).json({ error: "ID does not exist" });
   }
-  tracks[index] = req.body;
+  tracks[index] = value;
   writeTracksData(tracks);
   return res.status(200).json(tracks[index]);
 }
@@ -87,7 +86,10 @@ function updateTrack(req, res) {
 // PATCH /:id ------------------------------------------------------------
 function updateTrackProperty(req, res) {
   // joi validation
-  const { error } = joi.trackSchemaOptional.validate(req.body, joi.config);
+  const { error, value } = joi.trackSchemaOptional.validate(
+    req.body,
+    joi.config
+  );
   if (error) {
     const errors = error.details.map((detail) => detail.message);
     return res.status(400).json({ error: errors });
@@ -99,8 +101,7 @@ function updateTrackProperty(req, res) {
   if (index === -1) {
     return res.status(404).json({ error: "ID does not exist" });
   }
-  delete req.body.id;
-  tracks[index] = { ...tracks[index], ...req.body };
+  tracks[index] = { ...tracks[index], ...value };
   writeTracksData(tracks);
   return res.status(200).json(tracks[index]);
 }
