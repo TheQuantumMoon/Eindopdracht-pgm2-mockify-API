@@ -1,7 +1,7 @@
 const Joi = require("joi");
 
 // config for all joi validations
-const config = { abortEarly: false, convert: false };
+const config = { abortEarly: false, convert: false, stripUnknown: true };
 
 // POST
 const playlistSchema = Joi.object({
@@ -10,7 +10,7 @@ const playlistSchema = Joi.object({
   author: Joi.string().required(),
   visibility: Joi.string().valid("public", "private").required(),
   spotifyUrl: Joi.string().uri().required(),
-}).unknown();
+});
 
 // PUT /:id
 const playlistSchemaPlusID = playlistSchema.keys({
@@ -24,7 +24,7 @@ const playlistSchemaOptional = Joi.object({
   author: Joi.string(),
   visibility: Joi.string().valid("public", "private"),
   spotifyUrl: Joi.string().uri(),
-}).unknown();
+});
 
 module.exports = {
   playlistSchema,

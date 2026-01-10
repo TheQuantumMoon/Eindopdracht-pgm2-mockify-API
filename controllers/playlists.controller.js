@@ -54,14 +54,13 @@ function getPlaylistById(req, res) {
 // POST ------------------------------------------------------------
 function addPlaylist(req, res) {
   // joi validation
-  const { error } = joi.playlistSchema.validate(req.body, joi.config);
+  const { error, value } = joi.playlistSchema.validate(req.body, joi.config);
   if (error) {
     const errors = error.details.map((detail) => detail.message);
     return res.status(400).json({ error: errors });
   }
   const playlists = getPlaylistsData();
-  delete req.body.id;
-  const newPlaylist = { id: crypto.randomUUID(), ...req.body };
+  const newPlaylist = { id: crypto.randomUUID(), ...value };
   const newPlaylists = [...playlists, newPlaylist];
   writePlaylistsData(newPlaylists);
   return res.status(201).json(newPlaylist);
@@ -70,7 +69,10 @@ function addPlaylist(req, res) {
 // PUT /:id ------------------------------------------------------------
 function updatePlaylist(req, res) {
   // joi validation
-  const { error } = joi.playlistSchemaPlusID.validate(req.body, joi.config);
+  const { error, value } = joi.playlistSchemaPlusID.validate(
+    req.body,
+    joi.config
+  );
   if (error) {
     const errors = error.details.map((detail) => detail.message);
     return res.status(400).json({ error: errors });
@@ -82,7 +84,7 @@ function updatePlaylist(req, res) {
   if (index === -1) {
     return res.status(404).json({ error: "ID does not exist" });
   }
-  playlists[index] = req.body;
+  playlists[index] = value;
   writePlaylistsData(playlists);
   return res.status(200).json(playlists[index]);
 }
@@ -90,7 +92,10 @@ function updatePlaylist(req, res) {
 // PATCH /:id ------------------------------------------------------------
 function updatePlaylistProperty(req, res) {
   // joi validation
-  const { error } = joi.playlistSchemaOptional.validate(req.body, joi.config);
+  const { error, value } = joi.playlistSchemaOptional.validate(
+    req.body,
+    joi.config
+  );
   if (error) {
     const errors = error.details.map((detail) => detail.message);
     return res.status(400).json({ error: errors });
@@ -102,8 +107,7 @@ function updatePlaylistProperty(req, res) {
   if (index === -1) {
     return res.status(404).json({ error: "ID does not exist" });
   }
-  delete req.body.id;
-  playlists[index] = { ...playlists[index], ...req.body };
+  playlists[index] = { ...playlists[index], ...value };
   writePlaylistsData(playlists);
   return res.status(200).json(playlists[index]);
 }
