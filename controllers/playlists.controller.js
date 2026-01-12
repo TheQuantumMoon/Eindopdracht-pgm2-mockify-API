@@ -36,7 +36,6 @@ function sortByQuery(playlists, queries) {
   }
   return playlists;
 }
-
 // GET ------------------------------------------------------------
 function getPlaylists(req, res) {
   let playlists = getPlaylistsData();
