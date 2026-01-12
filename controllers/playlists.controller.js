@@ -16,27 +16,33 @@ function writePlaylistsData(playlists) {
     JSON.stringify(playlists)
   );
 }
-function deleteUnwantedProperties(object) {
-  const wantedProperties = [];
+function sortByQuery(playlists, queries) {
+  const playlistProperties = ["name", "description", "author", "visibility"]; // non-unique properties
+  for (const query in queries) {
+    if (query === "sort") {
+      switch (queries[query]) {
+        case "asc":
+          playlists.sort((a, b) => a.name.localeCompare(b.name));
+          break;
+        case "desc":
+          playlists.sort((a, b) => -a.name.localeCompare(b.name));
+      }
+    }
+    if (playlistProperties.includes(query)) {
+      playlists = playlists.filter(
+        (playlist) => playlist[query] == queries[query]
+      );
+    }
+  }
+  return playlists;
 }
 
 // GET ------------------------------------------------------------
 function getPlaylists(req, res) {
-  const playlists = getPlaylistsData();
-  switch (req.query.sort) {
-    case "asc":
-      playlists.sort((a, b) => a.name.localeCompare(b.name));
-      break;
-    case "desc":
-      playlists.sort((a, b) => -a.name.localeCompare(b.name));
-      break;
-    case "":
-    case undefined:
-      break;
-    default:
-      return res.status(422).json({ error: "Invalid query parameter" });
-  }
-  return res.status(200).json(playlists);
+  let playlists = getPlaylistsData();
+  const queries = { ...req.query };
+  const sortedAndFilteredPlaylists = sortByQuery(playlists, queries);
+  return res.status(200).json(sortedAndFilteredPlaylists);
 }
 
 // GET /:id ------------------------------------------------------------

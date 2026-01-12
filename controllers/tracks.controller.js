@@ -16,24 +16,43 @@ function writeTracksData(track) {
     JSON.stringify(track)
   );
 }
+function sortByQuery(tracks, queries) {
+  const trackProperties = [
+    "name",
+    "bpm",
+    "durationSeconds",
+    "yearOfRelease",
+    "artists",
+    "genres",
+  ]; // non-unique properties
+  for (const query in queries) {
+    if (query === "sort") {
+      switch (queries[query]) {
+        case "asc":
+          tracks.sort((a, b) => a.name.localeCompare(b.name));
+          break;
+        case "desc":
+          tracks.sort((a, b) => -a.name.localeCompare(b.name));
+      }
+    }
+    if (trackProperties.includes(query)) {
+      tracks = tracks.filter((track) =>
+        // if the property is an array, another checking method is used
+        Array.isArray(track[query])
+          ? track[query].includes(queries[query])
+          : track[query] == queries[query]
+      );
+    }
+  }
+  return tracks;
+}
 
 // GET ------------------------------------------------------------
 function getTracks(req, res) {
   const tracks = getTracksData();
-  switch (req.query.sort) {
-    case "asc":
-      tracks.sort((a, b) => a.name.localeCompare(b.name));
-      break;
-    case "desc":
-      tracks.sort((a, b) => -a.name.localeCompare(b.name));
-      break;
-    case "":
-    case undefined:
-      break;
-    default:
-      return res.status(422).json({ error: "Invalid query parameter" });
-  }
-  return res.status(200).json(tracks);
+  const queries = { ...req.query };
+  const sortedAndFilteredTracks = sortByQuery(tracks, queries);
+  return res.status(200).json(sortedAndFilteredTracks);
 }
 
 // GET /:id ------------------------------------------------------------

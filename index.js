@@ -1,3 +1,8 @@
+/*
+ * Vragen aan Karel:
+ * Bij de PATCH methode, mag de gebruiker meerdere properties aanpassen of is er maar 1 toegelaten per keer?
+ */
+
 const express = require("express");
 const app = express();
 const port = 3000;
