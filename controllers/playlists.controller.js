@@ -1,21 +1,37 @@
+// Imports the needed modules
 const fs = require("fs");
 const path = require("path");
 const crypto = require("crypto");
 const joi = require("../schemas/playlists.schemas");
 
-// controller helpers
+/**
+ * Gets playlists.json and parses it as an array of objects
+ * @returns {object[]}
+ */
 function getPlaylistsData() {
   const playlistsFile = fs.readFileSync(
     path.join(__dirname, "..", "models", "playlists.json"),
   );
   return JSON.parse(playlistsFile);
 }
+
+/**
+ * Writes an array of objects to playlists.json
+ * @param {object[]} playlists
+ */
 function writePlaylistsData(playlists) {
   fs.writeFileSync(
     path.join(__dirname, "..", "models", "playlists.json"),
     JSON.stringify(playlists),
   );
 }
+
+/**
+ * Sorts the playlists based on the given query params
+ * @param {object[]} playlists
+ * @param {object} queries
+ * @returns {object[]}
+ */
 function sortByQuery(playlists, queries) {
   const playlistProperties = [
     "name",
@@ -43,7 +59,14 @@ function sortByQuery(playlists, queries) {
   }
   return playlists;
 }
-// GET ------------------------------------------------------------
+
+// GET ------------------------------------------------------------------------------------
+/**
+ * Responds to a GET request by returning an (sorted) array of playlists from playlists.json
+ * @param {Request} req
+ * @param {Response} res
+ * @returns {Response}
+ */
 function getPlaylists(req, res) {
   let playlists = getPlaylistsData();
   const queries = { ...req.query };
@@ -51,7 +74,13 @@ function getPlaylists(req, res) {
   return res.status(200).json(sortedAndFilteredPlaylists);
 }
 
-// GET /:id ------------------------------------------------------------
+// GET /:id------------------------------------------------------------------------------------
+/**
+ * Responds to a GET /:id request by returning a playlist based on the given id from playlists.json + error handling (404)
+ * @param {Request} req
+ * @param {Response} res
+ * @returns {Response}
+ */
 function getPlaylistById(req, res) {
   const id = req.params.id;
   const playlists = getPlaylistsData();
@@ -63,7 +92,14 @@ function getPlaylistById(req, res) {
   return res.status(200).json(playlist);
 }
 
-// POST ------------------------------------------------------------
+// POST ------------------------------------------------------------------------------------
+/**
+ * Responds to a POST request by adding the request body to playlists.json
+ * and returning the newly added playlist + (joi) error handling (400)
+ * @param {Request} req
+ * @param {Response} res
+ * @returns {Response}
+ */
 function addPlaylist(req, res) {
   // joi validation
   const { error, value } = joi.playlistSchema.validate(req.body, joi.config);
@@ -78,7 +114,14 @@ function addPlaylist(req, res) {
   return res.status(201).json(newPlaylist);
 }
 
-// PUT /:id ------------------------------------------------------------
+// PUT /:id ------------------------------------------------------------------------------------
+/**
+ * Responds to a PUT /:id request by replacing the playlist with the given id in playlists.json
+ * with the request body and returning the newly added playlist + (joi) error handling (400, 404)
+ * @param {Request} req
+ * @param {Response} res
+ * @returns {Response}
+ */
 function updatePlaylist(req, res) {
   // joi validation
   const { error, value } = joi.playlistSchemaPlusID.validate(
@@ -101,7 +144,14 @@ function updatePlaylist(req, res) {
   return res.status(200).json(playlists[index]);
 }
 
-// PATCH /:id ------------------------------------------------------------
+// PATCH /:id ------------------------------------------------------------------------------------
+/**
+ * Responds to a PATCH /:id request by replacing attributes of the playlist with the te given id in playlists.json
+ * by the given attributes in de request body and returning the changed playlist + (joi) error handling (400, 404)
+ * @param {Request} req
+ * @param {Response} res
+ * @returns {Response}
+ */
 function updatePlaylistProperty(req, res) {
   // joi validation
   const { error, value } = joi.playlistSchemaOptional.validate(
@@ -124,7 +174,13 @@ function updatePlaylistProperty(req, res) {
   return res.status(200).json(playlists[index]);
 }
 
-// DELETE /:id ------------------------------------------------------------
+// DELETE /:id ------------------------------------------------------------------------------------
+/**
+ * Removes the playlist with the given id from playlists.json
+ * @param {Request} req
+ * @param {Response} res
+ * @returns {Response}
+ */
 function removePlaylist(req, res) {
   const id = req.params.id;
   const playlists = getPlaylistsData();

@@ -2,7 +2,7 @@
 
 ## Introduction
 
-Mockify is een RESTful API gebouwd met Node.js en Express. De applicatie fungeert als een mock back-end voor het beheren van muzieknummers (tracks) en afspeellijsten (playlists). De data wordt opgeslagen in en gelezen uit een lokaal JSON-bestand, waarbij gebruik is gemaakt van bestandssysteem-interacties (fs).
+Mockify is een RESTful API gebouwd met Node.js en Express. De applicatie fungeert als een mock back-end voor het beheren van muzieknummers (tracks) en afspeellijsten (playlists). De data wordt opgeslagen in en gelezen uit een lokaal JSON-bestand, waarbij gebruik is gemaakt van bestandssysteem-interacties (fs). JsDoc-documentatie is aanwezig.
 
 Dit project is ontwikkeld als eindopdracht voor het vak PGM 2.
 
@@ -66,4 +66,4 @@ Buiten de eerde vermelde sorteerfunctionaliteit, is er ook ingebouwde filtering 
 
 Arnout Hennion, Student Graduaat Programmeren, Arteveldehogeschool Gent
 
-_Deze beschrijving is gemaakt met behulp van_ [Gemini](https://gemini.google.com/)
+_Deze beschrijving is gemaakt met ondersteunig van_ [Gemini](https://gemini.google.com/)
