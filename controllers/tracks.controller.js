@@ -6,14 +6,14 @@ const joi = require("../schemas/tracks.schemas");
 // controller helpers
 function getTracksData() {
   const trackFile = fs.readFileSync(
-    path.join(__dirname, "..", "models", "tracks.json")
+    path.join(__dirname, "..", "models", "tracks.json"),
   );
   return JSON.parse(trackFile);
 }
 function writeTracksData(track) {
   fs.writeFileSync(
     path.join(__dirname, "..", "models", "tracks.json"),
-    JSON.stringify(track)
+    JSON.stringify(track),
   );
 }
 function sortByQuery(tracks, queries) {
@@ -24,10 +24,12 @@ function sortByQuery(tracks, queries) {
     "yearOfRelease",
     "artists",
     "genres",
-  ]; // non-unique properties
+    "spotifyUrl",
+  ]; // no id
   for (const query in queries) {
+    const queryValue = String(queries[query]).toLowerCase();
     if (query === "sort") {
-      switch (queries[query]) {
+      switch (queryValue) {
         case "asc":
           tracks.sort((a, b) => a.name.localeCompare(b.name));
           break;
@@ -37,10 +39,11 @@ function sortByQuery(tracks, queries) {
     }
     if (trackProperties.includes(query)) {
       tracks = tracks.filter((track) =>
-        // if the property is an array, another checking method is used
         Array.isArray(track[query])
-          ? track[query].includes(queries[query])
-          : track[query] == queries[query]
+          ? track[query].some((track) =>
+              String(track).toLowerCase().includes(queryValue),
+            )
+          : String(track[query]).toLowerCase().includes(queryValue),
       );
     }
   }
@@ -107,7 +110,7 @@ function updateTrackProperty(req, res) {
   // joi validation
   const { error, value } = joi.trackSchemaOptional.validate(
     req.body,
-    joi.config
+    joi.config,
   );
   if (error) {
     const errors = error.details.map((detail) => detail.message);

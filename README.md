@@ -32,7 +32,7 @@ De API biedt volledige CRUD-functionaliteit aan voor twee models: tracks en play
 
 - Validatie: Inputvalidatie is geïmplementeerd met Joi om te garanderen dat data correct wordt opgeslagen.
 
-- Input Filtering:
+- Input Filtering: Mogelijkheid om met query parameters te filteren op de naam van een attribuut (mag deel van de zoekterm zijn en is niet-hoofdlettergevoelig)
 
 - Sorting: Mogelijkheid om lijsten oplopend (asc) of aflopend (desc) te sorteren via query parameters.
 
@@ -40,27 +40,27 @@ De API biedt volledige CRUD-functionaliteit aan voor twee models: tracks en play
 
 ### Endpoints
 
-| Methode | Endpoint          | Beschrijving                     | Query Params  |
-| :------ | :---------------- | :------------------------------- | :------------ |
-| GET     | `/api/tracks`     | Haal alle nummers op             | sort=asc/desc |
-| GET     | `/api/tracks/:id` | Haal één nummer op basis van ID  | /             |
-| POST    | `/api/tracks`     | Voeg een nieuw nummer toe        | /             |
-| PUT     | `/api/tracks/:id` | Vervang een volledig nummer      | /             |
-| PATCH   | `/api/tracks/:id` | Bewerk een specifieke eigenschap | /             |
-| DELETE  | `/api/tracks/:id` | Verwijder een nummer             | /             |
+| Methode | Endpoint      | Beschrijving                     | Query Params  |
+| :------ | :------------ | :------------------------------- | :------------ |
+| GET     | `/tracks`     | Haal alle nummers op             | sort=asc/desc |
+| GET     | `/tracks/:id` | Haal één nummer op basis van ID  | /             |
+| POST    | `/tracks`     | Voeg een nieuw nummer toe        | /             |
+| PUT     | `/tracks/:id` | Vervang een volledig nummer      | /             |
+| PATCH   | `/tracks/:id` | Bewerk een specifieke eigenschap | /             |
+| DELETE  | `/tracks/:id` | Verwijder een nummer             | /             |
 
-| Methode | Endpoint             | Beschrijving                          | Query Params  |
-| :------ | :------------------- | :------------------------------------ | :------------ |
-| GET     | `/api/playlists`     | Haal alle afspeellijsten op           | sort=asc/desc |
-| GET     | `/api/playlists/:id` | Haal één afspeellijst op basis van ID | /             |
-| POST    | `/api/playlists`     | Voeg een nieuwe afspeellijst toe      | /             |
-| PUT     | `/api/playlists/:id` | Vervang een volledige afspeellijst    | /             |
-| PATCH   | `/api/playlists/:id` | Bewerk een specifieke eigenschap      | /             |
-| DELETE  | `/api/playlists/:id` | Verwijder een afspeellijst            | /             |
+| Methode | Endpoint         | Beschrijving                          | Query Params  |
+| :------ | :--------------- | :------------------------------------ | :------------ |
+| GET     | `/playlists`     | Haal alle afspeellijsten op           | sort=asc/desc |
+| GET     | `/playlists/:id` | Haal één afspeellijst op basis van ID | /             |
+| POST    | `/playlists`     | Voeg een nieuwe afspeellijst toe      | /             |
+| PUT     | `/playlists/:id` | Vervang een volledige afspeellijst    | /             |
+| PATCH   | `/playlists/:id` | Bewerk een specifieke eigenschap      | /             |
+| DELETE  | `/playlists/:id` | Verwijder een afspeellijst            | /             |
 
 ### Filtering
 
-Buiten de eerde vermelde sorteerfunctionaliteit, is er ook ingebouwde filtering aan de hand van query parameters. Hierbij geeft je de naam van het attribuut waarop je wilt filteren, bv "name" en de waarde. Je kan zo veel verschillende parameters stacken. Foute attribuut namen en de parameters "id" en "spotifyUrl" worden genegeerd
+Buiten de eerde vermelde sorteerfunctionaliteit, is er ook ingebouwde filtering aan de hand van query parameters. Hierbij geef je de naam van het attribuut waarop je wilt filteren, bv "name" en de waarde. Je kan zo veel verschillende parameters stacken. Foute attribuut namen en de parameter "id" wordt genegeerd
 
 ## Author
 

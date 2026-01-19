@@ -6,21 +6,28 @@ const joi = require("../schemas/playlists.schemas");
 // controller helpers
 function getPlaylistsData() {
   const playlistsFile = fs.readFileSync(
-    path.join(__dirname, "..", "models", "playlists.json")
+    path.join(__dirname, "..", "models", "playlists.json"),
   );
   return JSON.parse(playlistsFile);
 }
 function writePlaylistsData(playlists) {
   fs.writeFileSync(
     path.join(__dirname, "..", "models", "playlists.json"),
-    JSON.stringify(playlists)
+    JSON.stringify(playlists),
   );
 }
 function sortByQuery(playlists, queries) {
-  const playlistProperties = ["name", "description", "author", "visibility"]; // non-unique properties
+  const playlistProperties = [
+    "name",
+    "description",
+    "author",
+    "visibility",
+    "spotifyUrl",
+  ]; // no id
   for (const query in queries) {
+    const queryValue = String(queries[query]).toLowerCase();
     if (query === "sort") {
-      switch (queries[query]) {
+      switch (queryValue) {
         case "asc":
           playlists.sort((a, b) => a.name.localeCompare(b.name));
           break;
@@ -29,8 +36,8 @@ function sortByQuery(playlists, queries) {
       }
     }
     if (playlistProperties.includes(query)) {
-      playlists = playlists.filter(
-        (playlist) => playlist[query] == queries[query]
+      playlists = playlists.filter((playlist) =>
+        String(playlist[query]).toLowerCase().includes(queryValue),
       );
     }
   }
@@ -76,7 +83,7 @@ function updatePlaylist(req, res) {
   // joi validation
   const { error, value } = joi.playlistSchemaPlusID.validate(
     req.body,
-    joi.config
+    joi.config,
   );
   if (error) {
     const errors = error.details.map((detail) => detail.message);
@@ -99,7 +106,7 @@ function updatePlaylistProperty(req, res) {
   // joi validation
   const { error, value } = joi.playlistSchemaOptional.validate(
     req.body,
-    joi.config
+    joi.config,
   );
   if (error) {
     const errors = error.details.map((detail) => detail.message);
