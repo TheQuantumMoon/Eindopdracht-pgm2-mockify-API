@@ -3,7 +3,7 @@ const Joi = require("joi");
 // config for all joi validations
 const config = { abortEarly: false, convert: false, stripUnknown: true };
 
-// POST
+// POST, PUT /:id
 const playlistSchema = Joi.object({
   name: Joi.string().required(),
   description: Joi.string().required(),
@@ -13,9 +13,9 @@ const playlistSchema = Joi.object({
 });
 
 // PUT /:id
-const playlistSchemaPlusID = playlistSchema.keys({
-  id: Joi.string().uuid().required(),
-});
+// const playlistSchemaPlusID = playlistSchema.keys({
+//   id: Joi.string().uuid().required(),
+// });
 
 // PATCH /:id
 const playlistSchemaOptional = Joi.object({
@@ -28,7 +28,6 @@ const playlistSchemaOptional = Joi.object({
 
 module.exports = {
   playlistSchema,
-  playlistSchemaPlusID,
   playlistSchemaOptional,
   config,
 };

@@ -130,7 +130,7 @@ function addTrack(req, res) {
  */
 function updateTrack(req, res) {
   // joi validation
-  const { error, value } = joi.trackSchemaPlusID.validate(req.body, joi.config);
+  const { error, value } = joi.trackSchema.validate(req.body, joi.config);
   if (error) {
     const errors = error.details.map((detail) => detail.message);
     return res.status(400).json({ error: errors });
@@ -142,7 +142,7 @@ function updateTrack(req, res) {
   if (index === -1) {
     return res.status(404).json({ error: "ID does not exist" });
   }
-  tracks[index] = value;
+  tracks[index] = { ...tracks[index], ...value };
   writeTracksData(tracks);
   return res.status(200).json(tracks[index]);
 }

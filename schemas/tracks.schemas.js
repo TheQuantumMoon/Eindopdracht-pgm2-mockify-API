@@ -14,10 +14,10 @@ const trackSchema = Joi.object({
   spotifyUrl: Joi.string().uri().required(),
 });
 
-// PUT /:id
-const trackSchemaPlusID = trackSchema.keys({
-  id: Joi.string().uuid().required(),
-});
+// // PUT /:id
+// const trackSchemaPlusID = trackSchema.keys({
+//   id: Joi.string().uuid().required(),
+// });
 
 // PATCH /:id
 const trackSchemaOptional = Joi.object({
@@ -32,7 +32,6 @@ const trackSchemaOptional = Joi.object({
 
 module.exports = {
   trackSchema,
-  trackSchemaPlusID,
   trackSchemaOptional,
   config,
 };

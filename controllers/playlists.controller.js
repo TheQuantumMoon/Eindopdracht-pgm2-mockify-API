@@ -124,10 +124,7 @@ function addPlaylist(req, res) {
  */
 function updatePlaylist(req, res) {
   // joi validation
-  const { error, value } = joi.playlistSchemaPlusID.validate(
-    req.body,
-    joi.config,
-  );
+  const { error, value } = joi.playlistSchema.validate(req.body, joi.config);
   if (error) {
     const errors = error.details.map((detail) => detail.message);
     return res.status(400).json({ error: errors });
@@ -139,7 +136,8 @@ function updatePlaylist(req, res) {
   if (index === -1) {
     return res.status(404).json({ error: "ID does not exist" });
   }
-  playlists[index] = value;
+
+  playlists[index] = { ...playlists[index], ...value };
   writePlaylistsData(playlists);
   return res.status(200).json(playlists[index]);
 }
