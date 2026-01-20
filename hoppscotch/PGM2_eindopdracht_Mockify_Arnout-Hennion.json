@@ -1,0 +1,369 @@
+{
+  "v": 11,
+  "name": "PGM2_eindopdracht_Mockify_Arnout-Hennion",
+  "folders": [
+    {
+      "v": 11,
+      "name": "playlists",
+      "folders": [],
+      "requests": [
+        {
+          "v": "17",
+          "name": "GET /playlists",
+          "method": "GET",
+          "endpoint": "http://localhost:3000/playlists/",
+          "params": [
+            {
+              "key": "sort",
+              "value": "desc",
+              "active": false,
+              "description": ""
+            },
+            {
+              "key": "description",
+              "value": "am",
+              "active": false,
+              "description": ""
+            },
+            {
+              "key": "name",
+              "value": "z",
+              "active": false,
+              "description": ""
+            }
+          ],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "// Check status code is 200 and the body length is 20\npw.test(\"Status code is 200 and the body length is 20\", () => {\n    pw.expect(pw.response.body.length).toBe(20);\n    pw.expect(pw.response.status).toBe(200);\n});\n",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "POST /playlists",
+          "method": "POST",
+          "endpoint": "http://localhost:3000/playlists/",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "// Check status code is 201\npw.test(\"Status code is 201\", ()=> {\n    pw.expect(pw.response.status).toBe(201);\n});\n\n// Set an environment variable\npw.env.set(\"dummyId\", pw.response.body.id);",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "  {\n    \"id\": \"9a8b7c6d-5e4f-3210-f987654321\",\n    \"name\": \"Slow Sunday Vibes 2\",\n    \"description\": \"Neem de tijd en ontspan met deze zachte tracks.\",\n    \"author\": \"Jan\",\n    \"visibility\": \"public\",\n    \"spotifyUrl\": \"https://open.spotify.com/playlist/37i9dQZF1DX4sWSpwq3uC3\"\n  }"
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "GET /playlists /:id",
+          "method": "GET",
+          "endpoint": "http://localhost:3000/playlists/<<dummyId>>",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "// Check status code is 200\npw.test(\"Status code is 200\", () => {\n    pw.expect(pw.response.status).toBe(200);\n});\n\n// Check JSON response id\npw.test(\"Check JSON response property\", ()=> {\n    pw.expect(pw.response.body.id).toBe(pw.env.get(\"dummyId\"));\n});\n\n// Check playlist attributes\npw.test(\"Check playlist attributes\", () => {\n  const playlist = pw.response.body;\n    pw.expect(playlist.id).toBeType(\"string\");\n    pw.expect(playlist.name).toBeType(\"string\");\n    pw.expect(playlist.description).toBeType(\"string\");\n    pw.expect(playlist.author).toBeType(\"string\");\n    pw.expect(playlist.visibility).toBeType(\"string\");\n    pw.expect(playlist.spotifyUrl).toBeType(\"string\");\n});\n",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [
+            {
+              "key": "dummyId",
+              "value": "",
+              "active": true
+            }
+          ],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "PUT /playlists/:id",
+          "method": "PUT",
+          "endpoint": "http://localhost:3000/playlists/<<dummyId>>",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "// Check status code is 200\npw.test(\"Status code is 200\", ()=> {\n    pw.expect(pw.response.status).toBe(200);\n});\n\n// Check JSON response id\npw.test(\"Check JSON response property\", ()=> {\n    pw.expect(pw.response.body.id).toBe(pw.env.get(\"dummyId\"));\n});",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "  {\n    \"id\": \"konijn\",\n    \"name\": \"Slow Sunday Vibes 4\",\n    \"description\": \"Neem de tijd en ontspan met deze zachte tracks.\",\n    \"author\": \"Sunday Chill\",\n    \"visibility\": \"public\",\n    \"spotifyUrl\": \"https://open.spotify.com/playlist/37i9dQZF1DX4sWSpwq3uC3\"\n  }"
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "PATCH /playlists/:id",
+          "method": "PATCH",
+          "endpoint": "http://localhost:3000/playlists/<<dummyId>>",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "// Check status code is 200\npw.test(\"Status code is 200\", ()=> {\n    pw.expect(pw.response.status).toBe(200);\n});\n\n// Check JSON response id\npw.test(\"Check JSON response property\", ()=> {\n    pw.expect(pw.response.body.id).toBe(pw.env.get(\"dummyId\"));\n});",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n  \"visibility\": \"private\"\n}"
+          },
+          "requestVariables": [
+            {
+              "key": "dummyId",
+              "value": "",
+              "active": false
+            }
+          ],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "DELETE /playlists/:id",
+          "method": "DELETE",
+          "endpoint": "http://localhost:3000/playlists/<<dummyId>>",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "// Check status code is 200\npw.test(\"Status code is 200\", ()=> {\n    pw.expect(pw.response.status).toBe(200);\n});",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [
+            {
+              "key": "dummyId",
+              "value": "",
+              "active": false
+            }
+          ],
+          "responses": {},
+          "description": null
+        }
+      ],
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "headers": [],
+      "variables": [],
+      "description": null
+    },
+    {
+      "v": 11,
+      "name": "tracks",
+      "folders": [],
+      "requests": [
+        {
+          "v": "17",
+          "name": "GET /tracks",
+          "method": "GET",
+          "endpoint": "http://localhost:3000/tracks/",
+          "params": [
+            {
+              "key": "sort",
+              "value": "asC",
+              "active": true,
+              "description": ""
+            },
+            {
+              "key": "bpm",
+              "value": "90",
+              "active": true,
+              "description": ""
+            }
+          ],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "// Check status code is 200 and the body length is 20\r\npw.test(\"Status code is 200 and the body length is 20\", () => {\r\n    pw.expect(pw.response.body.length).toBe(20);\r\n    pw.expect(pw.response.status).toBe(200);\r\n});",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "POST /tracks",
+          "method": "POST",
+          "endpoint": "http://localhost:3000/tracks/",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "// Check status code is 200\r\npw.test(\"Status code is 200\", ()=> {\r\n    pw.expect(pw.response.status).toBe(201);\r\n});\r\n\r\n// Set an environment variable\r\npw.env.set(\"dummyId\", pw.response.body.id);",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "  {\n    \"id\": \"konijn\",\n    \"name\": \"Morning Dew 2\",\n    \"bpm\": 100,\n    \"durationSeconds\": 192,\n    \"yearOfRelease\": 2021,\n    \"artists\": [\"Willow Green\"],\n    \"genres\": [\"Singer-Songwriter\", \"Pop\"],\n    \"spotifyUrl\": \"https://open.spotify.com/track/9jK0lL1mMnNoOpPqQrRsS\"\n  }"
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "GET /tracks/:id",
+          "method": "GET",
+          "endpoint": "http://localhost:3000/tracks/<<dummyId>>",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "// Check status code is 200\npw.test(\"Status code is 200\", ()=> {\n    pw.expect(pw.response.status).toBe(200);\n});\n\n// Check JSON response id\npw.test(\"Check JSON response id\", ()=> {\n    pw.expect(pw.response.body.id).toBe(pw.env.get(\"dummyId\"));\n});\n\n// Check track attributes\npw.test(\"Check track attributes\", () => {\n  const track = pw.response.body;\n    pw.expect(track.id).toBeType(\"string\");\n    pw.expect(track.name).toBeType(\"string\");\n    pw.expect(track.bpm).toBeType(\"number\");\n    pw.expect(track.durationSeconds).toBeType(\"number\");\n    pw.expect(track.yearOfRelease).toBeType(\"number\");\n    pw.expect(track.artists).toBeType(\"object\");\n    pw.expect(track.genres).toBeType(\"object\");\n    pw.expect(track.spotifyUrl).toBeType(\"string\");\n});",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [
+            {
+              "key": "dummyId",
+              "value": "a9b8c7d6-e5f4-3210-fedc-ba9876543210",
+              "active": false
+            }
+          ],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "PUT /tracks/:id",
+          "method": "PUT",
+          "endpoint": "http://localhost:3000/tracks/<<dummyId>>",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "// Check status code is 200\npw.test(\"Status code is 200\", ()=> {\n    pw.expect(pw.response.status).toBe(200);\n});\n\n// Check JSON response id\npw.test(\"Check JSON response property\", ()=> {\n    pw.expect(pw.response.body.id).toBe(pw.env.get(\"dummyId\"));\n});",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "  {\n    \"id\": \"konijn\",\n    \"name\": \"Morning Dew 3\",\n    \"bpm\": 100,\n    \"durationSeconds\": 192,\n    \"yearOfRelease\": 2021,\n    \"artists\": [\"Karel\"],\n    \"genres\": [\"Singer-Songwriter\", \"Pop\"],\n    \"spotifyUrl\": \"https://open.spotify.com/track/9jK0lL1mMnNoOpPqQrRsS\"\n  }"
+          },
+          "requestVariables": [
+            {
+              "key": "dummyId",
+              "value": "1",
+              "active": false
+            }
+          ],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "PATCH /tracks/:id",
+          "method": "PATCH",
+          "endpoint": "http://localhost:3000/tracks/<<dummyId>>",
+          "params": [],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "// Check status code is 200\npw.test(\"Status code is 200\", ()=> {\n    pw.expect(pw.response.status).toBe(200);\n});\n\n// Check JSON response id\npw.test(\"Check JSON response property\", ()=> {\n    pw.expect(pw.response.body.id).toBe(pw.env.get(\"dummyId\"));\n});",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": "application/json",
+            "body": "{\n\t\"durationSeconds\": 67\n}"
+          },
+          "requestVariables": [
+            {
+              "key": "id",
+              "value": "a1b2c3d4-e5f6-4a5b-bcde-f1234567890a",
+              "active": true
+            }
+          ],
+          "responses": {},
+          "description": null
+        },
+        {
+          "v": "17",
+          "name": "DELETE /tracks/:id",
+          "method": "DELETE",
+          "endpoint": "http://localhost:3000/tracks/<<dummyId>>",
+          "params": [
+            {
+              "key": "dummyId",
+              "value": "",
+              "active": false,
+              "description": ""
+            }
+          ],
+          "headers": [],
+          "preRequestScript": "",
+          "testScript": "// Check status code is 200\npw.test(\"Status code is 200\", ()=> {\n    pw.expect(pw.response.status).toBe(200);\n});",
+          "auth": {
+            "authType": "inherit",
+            "authActive": true
+          },
+          "body": {
+            "contentType": null,
+            "body": null
+          },
+          "requestVariables": [],
+          "responses": {},
+          "description": null
+        }
+      ],
+      "auth": {
+        "authType": "inherit",
+        "authActive": true
+      },
+      "headers": [],
+      "variables": [],
+      "description": null
+    }
+  ],
+  "requests": [],
+  "auth": {
+    "authType": "none",
+    "authActive": true
+  },
+  "headers": [],
+  "variables": [],
+  "description": ""
+}
